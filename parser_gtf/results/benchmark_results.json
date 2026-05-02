@@ -1,0 +1,303 @@
+{
+  "attr_keys_count": 18,
+  "attr_keys": [
+    "gene_id",
+    "gene_type",
+    "gene_name",
+    "level",
+    "tag",
+    "transcript_id",
+    "transcript_type",
+    "transcript_name",
+    "exon_number",
+    "exon_id",
+    "transcript_support_level",
+    "havana_transcript",
+    "hgnc_id",
+    "havana_gene",
+    "ont",
+    "protein_id",
+    "ccdsid",
+    "artif_dupl"
+  ],
+  "runs": [
+    {
+      "rows": 10000,
+      "cols": 25,
+      "elapsed_seconds": 0.29701229836791754,
+      "wall_clock_seconds": 0.3985805008560419,
+      "peak_rss_bytes": 210292736,
+      "stderr": "INFO:numexpr.utils:Note: NumExpr detected 32 cores but \"NUMEXPR_MAX_THREADS\" not set, so enforcing safe limit of 16.\nINFO:numexpr.utils:NumExpr defaulting to 16 threads.\nINFO:root:Extracted GTF attributes: ['gene_id', 'gene_type', 'gene_name', 'level', 'tag', 'transcript_id', 'transcript_type', 'transcript_name', 'exon_number', 'exon_id', 'transcript_support_level', 'havana_transcript', 'hgnc_id', 'havana_gene', 'ont', 'protein_id', 'ccdsid']\n",
+      "case": "small",
+      "library": "gtfparse",
+      "run_index": 1
+    },
+    {
+      "rows": 10000,
+      "cols": 25,
+      "elapsed_seconds": 0.3242738004773855,
+      "wall_clock_seconds": 0.459884031675756,
+      "peak_rss_bytes": 209494016,
+      "stderr": "INFO:numexpr.utils:Note: NumExpr detected 32 cores but \"NUMEXPR_MAX_THREADS\" not set, so enforcing safe limit of 16.\nINFO:numexpr.utils:NumExpr defaulting to 16 threads.\nINFO:root:Extracted GTF attributes: ['gene_id', 'gene_type', 'gene_name', 'level', 'tag', 'transcript_id', 'transcript_type', 'transcript_name', 'exon_number', 'exon_id', 'transcript_support_level', 'havana_transcript', 'hgnc_id', 'havana_gene', 'ont', 'protein_id', 'ccdsid']\n",
+      "case": "small",
+      "library": "gtfparse",
+      "run_index": 2
+    },
+    {
+      "rows": 10000,
+      "cols": 25,
+      "elapsed_seconds": 0.29744850005954504,
+      "wall_clock_seconds": 0.399586271494627,
+      "peak_rss_bytes": 209715200,
+      "stderr": "INFO:numexpr.utils:Note: NumExpr detected 32 cores but \"NUMEXPR_MAX_THREADS\" not set, so enforcing safe limit of 16.\nINFO:numexpr.utils:NumExpr defaulting to 16 threads.\nINFO:root:Extracted GTF attributes: ['gene_id', 'gene_type', 'gene_name', 'level', 'tag', 'transcript_id', 'transcript_type', 'transcript_name', 'exon_number', 'exon_id', 'transcript_support_level', 'havana_transcript', 'hgnc_id', 'havana_gene', 'ont', 'protein_id', 'ccdsid']\n",
+      "case": "small",
+      "library": "gtfparse",
+      "run_index": 3
+    },
+    {
+      "rows": 10000,
+      "cols": 25,
+      "elapsed_seconds": 0.31807291880249977,
+      "wall_clock_seconds": 0.4541788659989834,
+      "peak_rss_bytes": 206176256,
+      "stderr": "INFO:numexpr.utils:Note: NumExpr detected 32 cores but \"NUMEXPR_MAX_THREADS\" not set, so enforcing safe limit of 16.\nINFO:numexpr.utils:NumExpr defaulting to 16 threads.\nINFO:root:Extracted GTF attributes: ['gene_id', 'gene_type', 'gene_name', 'level', 'tag', 'transcript_id', 'transcript_type', 'transcript_name', 'exon_number', 'exon_id', 'transcript_support_level', 'havana_transcript', 'hgnc_id', 'havana_gene', 'ont', 'protein_id', 'ccdsid']\n",
+      "case": "small",
+      "library": "gtfparse",
+      "run_index": 4
+    },
+    {
+      "rows": 10000,
+      "cols": 25,
+      "elapsed_seconds": 0.3105242708697915,
+      "wall_clock_seconds": 0.3950690133497119,
+      "peak_rss_bytes": 210812928,
+      "stderr": "INFO:numexpr.utils:Note: NumExpr detected 32 cores but \"NUMEXPR_MAX_THREADS\" not set, so enforcing safe limit of 16.\nINFO:numexpr.utils:NumExpr defaulting to 16 threads.\nINFO:root:Extracted GTF attributes: ['gene_id', 'gene_type', 'gene_name', 'level', 'tag', 'transcript_id', 'transcript_type', 'transcript_name', 'exon_number', 'exon_id', 'transcript_support_level', 'havana_transcript', 'hgnc_id', 'havana_gene', 'ont', 'protein_id', 'ccdsid']\n",
+      "case": "small",
+      "library": "gtfparse",
+      "run_index": 5
+    },
+    {
+      "rows": 10000,
+      "cols": 25,
+      "elapsed_seconds": 0.3007179219275713,
+      "wall_clock_seconds": 0.3960770023986697,
+      "peak_rss_bytes": 210935808,
+      "stderr": "INFO:numexpr.utils:Note: NumExpr detected 32 cores but \"NUMEXPR_MAX_THREADS\" not set, so enforcing safe limit of 16.\nINFO:numexpr.utils:NumExpr defaulting to 16 threads.\nINFO:root:Extracted GTF attributes: ['gene_id', 'gene_type', 'gene_name', 'level', 'tag', 'transcript_id', 'transcript_type', 'transcript_name', 'exon_number', 'exon_id', 'transcript_support_level', 'havana_transcript', 'hgnc_id', 'havana_gene', 'ont', 'protein_id', 'ccdsid']\n",
+      "case": "small",
+      "library": "gtfparse",
+      "run_index": 6
+    },
+    {
+      "rows": 10000,
+      "cols": 25,
+      "elapsed_seconds": 0.3051922470331192,
+      "wall_clock_seconds": 0.40688573382794857,
+      "peak_rss_bytes": 211664896,
+      "stderr": "INFO:numexpr.utils:Note: NumExpr detected 32 cores but \"NUMEXPR_MAX_THREADS\" not set, so enforcing safe limit of 16.\nINFO:numexpr.utils:NumExpr defaulting to 16 threads.\nINFO:root:Extracted GTF attributes: ['gene_id', 'gene_type', 'gene_name', 'level', 'tag', 'transcript_id', 'transcript_type', 'transcript_name', 'exon_number', 'exon_id', 'transcript_support_level', 'havana_transcript', 'hgnc_id', 'havana_gene', 'ont', 'protein_id', 'ccdsid']\n",
+      "case": "small",
+      "library": "gtfparse",
+      "run_index": 7
+    },
+    {
+      "rows": 10000,
+      "cols": 26,
+      "elapsed_seconds": 0.2547634281218052,
+      "wall_clock_seconds": 0.34095056541264057,
+      "peak_rss_bytes": 245067776,
+      "stderr": "\n0rows [00:00, ?rows/s]\n10000rows [00:00, 393015.81rows/s]\n",
+      "case": "small",
+      "library": "polars_bio",
+      "run_index": 1
+    },
+    {
+      "rows": 10000,
+      "cols": 26,
+      "elapsed_seconds": 0.255120312795043,
+      "wall_clock_seconds": 0.34121542051434517,
+      "peak_rss_bytes": 245112832,
+      "stderr": "\n0rows [00:00, ?rows/s]\n10000rows [00:00, 392971.62rows/s]\n",
+      "case": "small",
+      "library": "polars_bio",
+      "run_index": 2
+    },
+    {
+      "rows": 10000,
+      "cols": 26,
+      "elapsed_seconds": 0.2526999209076166,
+      "wall_clock_seconds": 0.3469746932387352,
+      "peak_rss_bytes": 245399552,
+      "stderr": "\n0rows [00:00, ?rows/s]\n10000rows [00:00, 447158.71rows/s]\n",
+      "case": "small",
+      "library": "polars_bio",
+      "run_index": 3
+    },
+    {
+      "rows": 10000,
+      "cols": 26,
+      "elapsed_seconds": 0.2825402803719044,
+      "wall_clock_seconds": 0.3904348686337471,
+      "peak_rss_bytes": 245301248,
+      "stderr": "\n0rows [00:00, ?rows/s]\n10000rows [00:00, 322817.56rows/s]\n",
+      "case": "small",
+      "library": "polars_bio",
+      "run_index": 4
+    },
+    {
+      "rows": 10000,
+      "cols": 26,
+      "elapsed_seconds": 0.2725470960140228,
+      "wall_clock_seconds": 0.39477538131177425,
+      "peak_rss_bytes": 245051392,
+      "stderr": "\n0rows [00:00, ?rows/s]\n10000rows [00:00, 446563.60rows/s]\n",
+      "case": "small",
+      "library": "polars_bio",
+      "run_index": 5
+    },
+    {
+      "rows": 10000,
+      "cols": 26,
+      "elapsed_seconds": 0.2588539132848382,
+      "wall_clock_seconds": 0.34686611499637365,
+      "peak_rss_bytes": 245182464,
+      "stderr": "\n0rows [00:00, ?rows/s]\n10000rows [00:00, 426562.53rows/s]\n",
+      "case": "small",
+      "library": "polars_bio",
+      "run_index": 6
+    },
+    {
+      "rows": 10000,
+      "cols": 26,
+      "elapsed_seconds": 0.25356753822416067,
+      "wall_clock_seconds": 0.3426241325214505,
+      "peak_rss_bytes": 244899840,
+      "stderr": "\n0rows [00:00, ?rows/s]\n10000rows [00:00, 412727.70rows/s]\n",
+      "case": "small",
+      "library": "polars_bio",
+      "run_index": 7
+    },
+    {
+      "rows": 7750154,
+      "cols": 26,
+      "elapsed_seconds": 53.186185277067125,
+      "wall_clock_seconds": 53.779376196675,
+      "peak_rss_bytes": 21850411008,
+      "stderr": "INFO:numexpr.utils:Note: NumExpr detected 32 cores but \"NUMEXPR_MAX_THREADS\" not set, so enforcing safe limit of 16.\nINFO:numexpr.utils:NumExpr defaulting to 16 threads.\nINFO:root:Extracted GTF attributes: ['gene_id', 'gene_type', 'gene_name', 'level', 'tag', 'transcript_id', 'transcript_type', 'transcript_name', 'exon_number', 'exon_id', 'transcript_support_level', 'havana_transcript', 'hgnc_id', 'havana_gene', 'ont', 'protein_id', 'ccdsid', 'artif_dupl']\n",
+      "case": "full",
+      "library": "gtfparse",
+      "run_index": 1
+    },
+    {
+      "rows": 7750154,
+      "cols": 26,
+      "elapsed_seconds": 20.35133233293891,
+      "wall_clock_seconds": 20.64451095741242,
+      "peak_rss_bytes": 6927544320,
+      "stderr": "\n0rows [00:00, ?rows/s]\n40960rows [00:00, 407222.67rows/s]\n81920rows [00:00, 397455.23rows/s]\n122880rows [00:00, 392157.39rows/s]\n163840rows [00:00, 393593.57rows/s]\n204800rows [00:00, 395920.69rows/s]\n245760rows [00:00, 393439.64rows/s]\n286720rows [00:00, 395009.53rows/s]\n327680rows [00:00, 396810.32rows/s]\n368640rows [00:00, 397459.25rows/s]\n409600rows [00:01, 395469.70rows/s]\n458752rows [00:01, 400545.49rows/s]\n499712rows [00:01, 397285.72rows/s]\n540672rows [00:01, 396969.22rows/s]\n589824rows [00:01, 401359.43rows/s]\n630784rows [00:01, 402896.09rows/s]\n671744rows [00:01, 395568.81rows/s]\n712704rows [00:01, 396371.78rows/s]\n753664rows [00:01, 394251.70rows/s]\n794624rows [00:02, 398639.69rows/s]\n843776rows [00:02, 402536.77rows/s]\n892928rows [00:02, 406847.64rows/s]\n942080rows [00:02, 410835.31rows/s]\n991232rows [00:02, 412406.17rows/s]\n1040384rows [00:02, 414242.78rows/s]\n1089536rows [00:02, 415891.73rows/s]\n1138688rows [00:02, 412334.86rows/s]\n1187840rows [00:02, 406293.06rows/s]\n1228800rows [00:03, 400487.81rows/s]\n1269760rows [00:03, 396709.17rows/s]\n1310720rows [00:03, 396897.54rows/s]\n1351680rows [00:03, 395543.91rows/s]\n1392640rows [00:03, 394087.49rows/s]\n1433600rows [00:03, 392505.42rows/s]\n1474560rows [00:03, 394482.63rows/s]\n1515520rows [00:03, 393918.62rows/s]\n1556480rows [00:03, 393918.18rows/s]\n1597440rows [00:04, 392910.81rows/s]\n1638400rows [00:04, 394571.16rows/s]\n1679360rows [00:04, 394334.34rows/s]\n1720320rows [00:04, 395662.73rows/s]\n1761280rows [00:04, 392592.03rows/s]\n1802240rows [00:04, 391511.36rows/s]\n1843200rows [00:04, 391177.26rows/s]\n1884160rows [00:04, 393102.19rows/s]\n1925120rows [00:04, 393772.38rows/s]\n1966080rows [00:04, 395942.16rows/s]\n2007040rows [00:05, 390927.81rows/s]\n2048000rows [00:05, 382828.24rows/s]\n2088960rows [00:05, 382646.59rows/s]\n2129920rows [00:05, 389418.55rows/s]\n2170880rows [00:05, 391082.54rows/s]\n2211840rows [00:05, 395547.94rows/s]\n2252800rows [00:05, 395581.24rows/s]\n2293760rows [00:05, 399315.58rows/s]\n2334720rows [00:05, 400231.20rows/s]\n2375680rows [00:05, 400147.48rows/s]\n2416640rows [00:06, 393794.64rows/s]\n2457600rows [00:06, 392111.21rows/s]\n2498560rows [00:06, 391813.33rows/s]\n2539520rows [00:06, 391985.45rows/s]\n2580480rows [00:06, 393806.38rows/s]\n2621440rows [00:06, 389867.87rows/s]\n2662400rows [00:06, 393253.20rows/s]\n2703360rows [00:06, 392442.38rows/s]\n2744320rows [00:06, 392496.43rows/s]\n2793472rows [00:07, 398500.13rows/s]\n2834432rows [00:07, 397258.87rows/s]\n2875392rows [00:07, 395824.94rows/s]\n2916352rows [00:07, 398224.74rows/s]\n2957312rows [00:07, 397550.34rows/s]\n2998272rows [00:07, 398932.55rows/s]\n3039232rows [00:07, 397453.11rows/s]\n3080192rows [00:07, 396925.12rows/s]\n3121152rows [00:07, 395458.53rows/s]\n3162112rows [00:07, 395337.36rows/s]\n3203072rows [00:08, 395580.88rows/s]\n3244032rows [00:08, 396560.88rows/s]\n3284992rows [00:08, 397932.73rows/s]\n3325952rows [00:08, 393062.60rows/s]\n3366912rows [00:08, 388625.31rows/s]\n3407872rows [00:08, 391453.34rows/s]\n3448832rows [00:08, 392341.15rows/s]\n3489792rows [00:08, 391894.67rows/s]\n3530752rows [00:08, 395269.83rows/s]\n3571712rows [00:09, 395342.54rows/s]\n3612672rows [00:09, 397239.51rows/s]\n3661824rows [00:09, 407329.98rows/s]\n3702784rows [00:09, 405062.93rows/s]\n3743744rows [00:09, 401804.65rows/s]\n3784704rows [00:09, 400599.39rows/s]\n3825664rows [00:09, 396736.88rows/s]\n3866624rows [00:09, 395560.31rows/s]\n3907584rows [00:09, 397506.83rows/s]\n3948544rows [00:09, 395938.82rows/s]\n3989504rows [00:10, 398487.63rows/s]\n4030464rows [00:10, 398081.08rows/s]\n4071424rows [00:10, 398174.78rows/s]\n4112384rows [00:10, 400707.02rows/s]\n4161536rows [00:10, 404046.85rows/s]\n4202496rows [00:10, 404368.93rows/s]\n4243456rows [00:10, 401645.85rows/s]\n4284416rows [00:10, 398683.19rows/s]\n4325376rows [00:10, 398418.37rows/s]\n4366336rows [00:10, 395329.79rows/s]\n4407296rows [00:11, 396475.94rows/s]\n4448256rows [00:11, 395565.60rows/s]\n4489216rows [00:11, 393849.40rows/s]\n4530176rows [00:11, 394288.17rows/s]\n4571136rows [00:11, 392303.75rows/s]\n4612096rows [00:11, 389712.85rows/s]\n4653056rows [00:11, 389571.15rows/s]\n4694016rows [00:11, 391974.24rows/s]\n4734976rows [00:11, 392785.24rows/s]\n4775936rows [00:12, 391282.17rows/s]\n4816896rows [00:12, 390918.71rows/s]\n4857856rows [00:12, 387909.21rows/s]\n4898816rows [00:12, 385637.52rows/s]\n4939776rows [00:12, 385575.39rows/s]\n4980736rows [00:12, 384083.43rows/s]\n5021696rows [00:12, 383287.63rows/s]\n5062656rows [00:12, 380804.42rows/s]\n5103616rows [00:12, 384116.17rows/s]\n5144576rows [00:13, 383473.17rows/s]\n5185536rows [00:13, 388183.79rows/s]\n5226496rows [00:13, 387703.25rows/s]\n5267456rows [00:13, 387371.77rows/s]\n5308416rows [00:13, 387566.09rows/s]\n5349376rows [00:13, 388427.24rows/s]\n5390336rows [00:13, 388420.42rows/s]\n5431296rows [00:13, 389618.84rows/s]\n5472256rows [00:13, 388666.46rows/s]\n5513216rows [00:13, 389687.06rows/s]\n5554176rows [00:14, 382980.28rows/s]\n5595136rows [00:14, 380437.71rows/s]\n5636096rows [00:14, 375626.24rows/s]\n5677056rows [00:14, 372250.60rows/s]\n5718016rows [00:14, 371081.31rows/s]\n5758976rows [00:14, 373938.82rows/s]\n5799936rows [00:14, 369767.48rows/s]\n5840896rows [00:14, 369172.68rows/s]\n5881856rows [00:14, 366595.12rows/s]\n5922816rows [00:15, 366427.95rows/s]\n5963776rows [00:15, 365537.30rows/s]\n6004736rows [00:15, 365692.18rows/s]\n6045696rows [00:15, 360633.18rows/s]\n6086656rows [00:15, 361377.29rows/s]\n6127616rows [00:15, 360550.88rows/s]\n6168576rows [00:15, 361741.68rows/s]\n6209536rows [00:15, 360356.75rows/s]\n6250496rows [00:15, 359630.80rows/s]\n6291456rows [00:16, 363991.88rows/s]\n6332416rows [00:16, 363831.84rows/s]\n6373376rows [00:16, 361627.48rows/s]\n6414336rows [00:16, 362540.47rows/s]\n6455296rows [00:16, 362374.26rows/s]\n6496256rows [00:16, 363659.68rows/s]\n6537216rows [00:16, 358479.39rows/s]\n6578176rows [00:16, 354180.79rows/s]\n6619136rows [00:16, 357221.81rows/s]\n6660096rows [00:17, 358794.77rows/s]\n6701056rows [00:17, 355010.53rows/s]\n6742016rows [00:17, 358259.93rows/s]\n6782976rows [00:17, 357036.22rows/s]\n6823936rows [00:17, 361711.38rows/s]\n6864896rows [00:17, 361883.89rows/s]\n6905856rows [00:17, 360020.66rows/s]\n6946816rows [00:17, 362110.31rows/s]\n6987776rows [00:18, 361104.14rows/s]\n7028736rows [00:18, 361801.89rows/s]\n7069696rows [00:18, 367672.57rows/s]\n7110656rows [00:18, 370466.17rows/s]\n7151616rows [00:18, 370480.44rows/s]\n7192576rows [00:18, 370620.86rows/s]\n7233536rows [00:18, 373567.53rows/s]\n7274496rows [00:18, 372874.20rows/s]\n7315456rows [00:18, 370306.01rows/s]\n7356416rows [00:19, 369101.67rows/s]\n7397376rows [00:19, 368663.24rows/s]\n7438336rows [00:19, 368457.91rows/s]\n7479296rows [00:19, 369458.71rows/s]\n7520256rows [00:19, 367324.46rows/s]\n7561216rows [00:19, 362885.56rows/s]\n7602176rows [00:19, 361746.48rows/s]\n7643136rows [00:19, 365336.18rows/s]\n7684096rows [00:19, 364813.50rows/s]\n7725056rows [00:20, 365268.18rows/s]\n7750154rows [00:20, 385782.74rows/s]\n",
+      "case": "full",
+      "library": "polars_bio",
+      "run_index": 1
+    }
+  ],
+  "summaries": [
+    {
+      "case": "small",
+      "library": "gtfparse",
+      "repeats": 7,
+      "rows": 10000,
+      "cols": 25,
+      "elapsed_seconds": {
+        "mean": 0.3076059939339757,
+        "stdev": 0.010524268850837102,
+        "min": 0.29701229836791754,
+        "max": 0.3242738004773855
+      },
+      "wall_clock_seconds": {
+        "mean": 0.4157516313716769,
+        "stdev": 0.02850132614916056,
+        "min": 0.3950690133497119,
+        "max": 0.459884031675756
+      },
+      "peak_rss_bytes": {
+        "mean": 209870262.85714287,
+        "stdev": 1790460.3013701467,
+        "min": 206176256,
+        "max": 211664896
+      }
+    },
+    {
+      "case": "small",
+      "library": "polars_bio",
+      "repeats": 7,
+      "rows": 10000,
+      "cols": 26,
+      "elapsed_seconds": {
+        "mean": 0.26144178424562725,
+        "stdev": 0.011533696510787218,
+        "min": 0.2526999209076166,
+        "max": 0.2825402803719044
+      },
+      "wall_clock_seconds": {
+        "mean": 0.3576915966612952,
+        "stdev": 0.02400738427723976,
+        "min": 0.34095056541264057,
+        "max": 0.39477538131177425
+      },
+      "peak_rss_bytes": {
+        "mean": 245145014.85714287,
+        "stdev": 166572.2654099701,
+        "min": 244899840,
+        "max": 245399552
+      }
+    },
+    {
+      "case": "full",
+      "library": "gtfparse",
+      "repeats": 1,
+      "rows": 7750154,
+      "cols": 26,
+      "elapsed_seconds": {
+        "mean": 53.186185277067125,
+        "stdev": 0.0,
+        "min": 53.186185277067125,
+        "max": 53.186185277067125
+      },
+      "wall_clock_seconds": {
+        "mean": 53.779376196675,
+        "stdev": 0.0,
+        "min": 53.779376196675,
+        "max": 53.779376196675
+      },
+      "peak_rss_bytes": {
+        "mean": 21850411008,
+        "stdev": 0.0,
+        "min": 21850411008,
+        "max": 21850411008
+      }
+    },
+    {
+      "case": "full",
+      "library": "polars_bio",
+      "repeats": 1,
+      "rows": 7750154,
+      "cols": 26,
+      "elapsed_seconds": {
+        "mean": 20.35133233293891,
+        "stdev": 0.0,
+        "min": 20.35133233293891,
+        "max": 20.35133233293891
+      },
+      "wall_clock_seconds": {
+        "mean": 20.64451095741242,
+        "stdev": 0.0,
+        "min": 20.64451095741242,
+        "max": 20.64451095741242
+      },
+      "peak_rss_bytes": {
+        "mean": 6927544320,
+        "stdev": 0.0,
+        "min": 6927544320,
+        "max": 6927544320
+      }
+    }
+  ]
+}
