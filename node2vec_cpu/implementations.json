@@ -1,0 +1,48 @@
+[
+  {
+    "name": "pecanpy",
+    "display_name": "krishnanlab/PecanPy",
+    "repo_url": "https://github.com/krishnanlab/PecanPy.git",
+    "default_branch": "master",
+    "rev": "743196280f33b97634901f3de355ccd7769d4b84",
+    "kind": "python",
+    "install": {
+      "editable": true
+    }
+  },
+  {
+    "name": "fastnode2vec",
+    "display_name": "louisabraham/fastnode2vec",
+    "repo_url": "https://github.com/louisabraham/fastnode2vec.git",
+    "default_branch": "master",
+    "rev": "4cda3c639978ea3ea53fa3fd90fbb76340f93a55",
+    "kind": "python",
+    "install": {
+      "editable": true
+    }
+  },
+  {
+    "name": "eliorc_node2vec",
+    "display_name": "eliorc/node2vec",
+    "repo_url": "https://github.com/eliorc/node2vec.git",
+    "default_branch": "master",
+    "rev": "872af473836786688707157d10ad2b7db3c6423d",
+    "kind": "python",
+    "install": {
+      "editable": true
+    }
+  },
+  {
+    "name": "node2vec_c",
+    "display_name": "xgfs/node2vec-c",
+    "repo_url": "https://github.com/xgfs/node2vec-c.git",
+    "default_branch": "master",
+    "rev": "898499234330ea1900d97ac0cdacf3ca1da77f2e",
+    "kind": "native",
+    "build": {
+      "command": [
+        "make"
+      ]
+    }
+  }
+]
