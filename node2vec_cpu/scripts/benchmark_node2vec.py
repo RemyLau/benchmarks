@@ -22,7 +22,7 @@ RUN_OUTPUTS_DIR = RESULTS_DIR / "run_outputs"
 MANIFEST_PATH = ROOT_DIR / "implementations.json"
 ARTIFACTS_DIR = ROOT_DIR / "artifacts" / "implementations"
 ADAPTER_PATH = Path(__file__).resolve().parent / "run_adapter.py"
-MEMORY_LIMIT_BYTES = 32 * 1024 * 1024 * 1024
+MEMORY_LIMIT_BYTES = 16 * 1024 * 1024 * 1024
 
 COMMON_PARAMS = {
     "dimensions": 128,
@@ -133,13 +133,30 @@ def is_oom_result(returncode: int, peak_rss: int, stdout: str, stderr: str, memo
     combined = (stdout + "\n" + stderr).lower()
     if "memoryerror" in combined or "std::bad_alloc" in combined or "cannot allocate memory" in combined:
         return True
-    if "signals.sigsegv" in combined or "sigsegv" in combined:
-        return True
     if peak_rss >= memory_limit_bytes:
         return True
-    if returncode < 0 and abs(returncode) in {9, 11}:
+    if returncode < 0 and abs(returncode) == 9:
         return True
     return False
+
+
+def failure_result(spec: dict, peak_rss: int, wall_clock: float, stdout: str, stderr: str, cpu_ids: list[int]) -> dict:
+    return {
+        "implementation": spec["implementation"]["name"],
+        "dataset": spec["dataset"]["name"],
+        "workers": spec["workers"],
+        "repeat": spec["repeat"],
+        "status": "failed",
+        "success": False,
+        "phase_seconds": {},
+        "wall_clock_seconds": wall_clock,
+        "peak_rss_bytes": peak_rss,
+        "stdout": stdout,
+        "stderr": stderr,
+        "cpu_affinity": cpu_ids,
+        "embedding_rows": None,
+        "embedding_dim": None,
+    }
 
 
 def run_once(spec: dict, poll_seconds: float) -> dict:
@@ -212,10 +229,7 @@ def run_once(spec: dict, poll_seconds: float) -> dict:
                 "embedding_rows": None,
                 "embedding_dim": None,
             }
-        raise RuntimeError(
-            f"{spec['implementation']['name']} failed on {spec['dataset']['name']} "
-            f"(workers={spec['workers']})\nSTDOUT:\n{stdout}\nSTDERR:\n{stderr}"
-        )
+        return failure_result(spec, peak_rss, wall_clock, stdout, stderr, cpu_ids)
 
     result = json.loads(stdout)
     result["status"] = "ok"
@@ -470,17 +484,28 @@ def main() -> None:
             embedding_rows = successful[0]["embedding_rows"]
             embedding_dim = successful[0]["embedding_dim"]
             largest_phase = None
-        else:
+        elif all(run["status"] == "oom" for run in selected):
             phase_summary = {}
             embedding_rows = None
             embedding_dim = None
             largest_phase = "oom"
+        else:
+            phase_summary = {}
+            embedding_rows = None
+            embedding_dim = None
+            largest_phase = "failed"
         summary = {
             "dataset": dataset_name,
             "implementation": implementation_name,
             "workers": workers,
             "repeats": len(selected),
-            "status": "oom" if all(run["status"] == "oom" for run in selected) else "ok",
+            "status": (
+                "ok"
+                if successful
+                else "oom"
+                if all(run["status"] == "oom" for run in selected)
+                else "failed"
+            ),
             "embedding_rows": embedding_rows,
             "embedding_dim": embedding_dim,
             "wall_clock_seconds": summarize([run["wall_clock_seconds"] for run in selected]),
