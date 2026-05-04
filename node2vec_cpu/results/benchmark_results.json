@@ -1,0 +1,2417 @@
+{
+  "params": {
+    "dimensions": 128,
+    "walk_length": 80,
+    "num_walks": 10,
+    "window_size": 10,
+    "negative_samples": 5,
+    "epochs": 1,
+    "p": 1.0,
+    "q": 0.5,
+    "seed": 42
+  },
+  "runs": [
+    {
+      "implementation": "pecanpy",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.00021535996347665787,
+        "transition_precompute": 2.9288844978436828,
+        "walk_generation": 2.740356548689306,
+        "embedding_training": 0.01395653747022152
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 6.291696486063302,
+      "peak_rss_bytes": 344006656,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.00021535996347665787, \"transition_precompute\": 2.9288844978436828, \"walk_generation\": 2.740356548689306, \"embedding_training\": 0.01395653747022152}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 1
+    },
+    {
+      "implementation": "pecanpy",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.00021507684141397476,
+        "transition_precompute": 2.9402512200176716,
+        "walk_generation": 2.736436084844172,
+        "embedding_training": 0.013766282238066196
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 6.293256530538201,
+      "peak_rss_bytes": 343801856,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.00021507684141397476, \"transition_precompute\": 2.9402512200176716, \"walk_generation\": 2.736436084844172, \"embedding_training\": 0.013766282238066196}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 2
+    },
+    {
+      "implementation": "pecanpy",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.00021462887525558472,
+        "transition_precompute": 2.952050074003637,
+        "walk_generation": 2.7455147076398134,
+        "embedding_training": 0.013881099410355091
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 6.298535797744989,
+      "peak_rss_bytes": 343769088,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.00021462887525558472, \"transition_precompute\": 2.952050074003637, \"walk_generation\": 2.7455147076398134, \"embedding_training\": 0.013881099410355091}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 3
+    },
+    {
+      "implementation": "pecanpy",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.00022507179528474808,
+        "transition_precompute": 2.945443995296955,
+        "walk_generation": 2.7420867178589106,
+        "embedding_training": 0.014136683195829391
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 6.287399707362056,
+      "peak_rss_bytes": 343760896,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.00022507179528474808, \"transition_precompute\": 2.945443995296955, \"walk_generation\": 2.7420867178589106, \"embedding_training\": 0.014136683195829391}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 4
+    },
+    {
+      "implementation": "pecanpy",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.0002138158306479454,
+        "transition_precompute": 2.931872297078371,
+        "walk_generation": 2.741391818970442,
+        "embedding_training": 0.013905481435358524
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 6.291967088356614,
+      "peak_rss_bytes": 343883776,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0002138158306479454, \"transition_precompute\": 2.931872297078371, \"walk_generation\": 2.741391818970442, \"embedding_training\": 0.013905481435358524}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 5
+    },
+    {
+      "implementation": "pecanpy",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.00020982977002859116,
+        "transition_precompute": 2.929996228776872,
+        "walk_generation": 2.7394314128905535,
+        "embedding_training": 0.013791105709969997
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 6.237514181062579,
+      "peak_rss_bytes": 343691264,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.00020982977002859116, \"transition_precompute\": 2.929996228776872, \"walk_generation\": 2.7394314128905535, \"embedding_training\": 0.013791105709969997}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 6
+    },
+    {
+      "implementation": "pecanpy",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.000211997888982296,
+        "transition_precompute": 2.948268985375762,
+        "walk_generation": 2.7406006176024675,
+        "embedding_training": 0.014261530712246895
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 6.294576782733202,
+      "peak_rss_bytes": 343629824,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.000211997888982296, \"transition_precompute\": 2.948268985375762, \"walk_generation\": 2.7406006176024675, \"embedding_training\": 0.014261530712246895}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 7
+    },
+    {
+      "implementation": "pecanpy",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.00020940043032169342,
+        "transition_precompute": 2.8640472246333957,
+        "walk_generation": 2.683518317528069,
+        "embedding_training": 0.01173549797385931
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 6.190308710560203,
+      "peak_rss_bytes": 344625152,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.00020940043032169342, \"transition_precompute\": 2.8640472246333957, \"walk_generation\": 2.683518317528069, \"embedding_training\": 0.01173549797385931}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 1
+    },
+    {
+      "implementation": "pecanpy",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.00021399464458227158,
+        "transition_precompute": 2.8703592671081424,
+        "walk_generation": 2.706126121804118,
+        "embedding_training": 0.013596350327134132
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 6.240503398701549,
+      "peak_rss_bytes": 344715264,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.00021399464458227158, \"transition_precompute\": 2.8703592671081424, \"walk_generation\": 2.706126121804118, \"embedding_training\": 0.013596350327134132}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 2
+    },
+    {
+      "implementation": "pecanpy",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.00019812211394309998,
+        "transition_precompute": 2.859210246242583,
+        "walk_generation": 2.701555574312806,
+        "embedding_training": 0.012033166363835335
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 6.19300452619791,
+      "peak_rss_bytes": 344829952,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.00019812211394309998, \"transition_precompute\": 2.859210246242583, \"walk_generation\": 2.701555574312806, \"embedding_training\": 0.012033166363835335}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 3
+    },
+    {
+      "implementation": "pecanpy",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.0002010725438594818,
+        "transition_precompute": 2.8920776760205626,
+        "walk_generation": 2.677291098050773,
+        "embedding_training": 0.013691999018192291
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 6.180921827442944,
+      "peak_rss_bytes": 344633344,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0002010725438594818, \"transition_precompute\": 2.8920776760205626, \"walk_generation\": 2.677291098050773, \"embedding_training\": 0.013691999018192291}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 4
+    },
+    {
+      "implementation": "pecanpy",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.00020988471806049347,
+        "transition_precompute": 2.8999365400522947,
+        "walk_generation": 2.684023725800216,
+        "embedding_training": 0.011793811805546284
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 6.247199763543904,
+      "peak_rss_bytes": 344616960,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.00020988471806049347, \"transition_precompute\": 2.8999365400522947, \"walk_generation\": 2.684023725800216, \"embedding_training\": 0.011793811805546284}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 5
+    },
+    {
+      "implementation": "pecanpy",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.0001981472596526146,
+        "transition_precompute": 2.899877220392227,
+        "walk_generation": 2.7012964570894837,
+        "embedding_training": 0.012929754331707954
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 6.244190172292292,
+      "peak_rss_bytes": 345059328,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0001981472596526146, \"transition_precompute\": 2.899877220392227, \"walk_generation\": 2.7012964570894837, \"embedding_training\": 0.012929754331707954}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 6
+    },
+    {
+      "implementation": "pecanpy",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.0002126181498169899,
+        "transition_precompute": 2.903220503591001,
+        "walk_generation": 2.7065594606101513,
+        "embedding_training": 0.013312575407326221
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 6.228845287114382,
+      "peak_rss_bytes": 344842240,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0002126181498169899, \"transition_precompute\": 2.903220503591001, \"walk_generation\": 2.7065594606101513, \"embedding_training\": 0.013312575407326221}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 7
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.0008722171187400818,
+        "embedding_training": 0.5781504474580288
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 1.0996184423565865,
+      "peak_rss_bytes": 250884096,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0008722171187400818, \"embedding_training\": 0.5781504474580288}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 1
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.0008311588317155838,
+        "embedding_training": 0.5710664698854089
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 1.1024101711809635,
+      "peak_rss_bytes": 250793984,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0008311588317155838, \"embedding_training\": 0.5710664698854089}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 2
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.0008252775296568871,
+        "embedding_training": 0.5706689842045307
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 1.1004260899499059,
+      "peak_rss_bytes": 250777600,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0008252775296568871, \"embedding_training\": 0.5706689842045307}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 3
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.0008270703256130219,
+        "embedding_training": 0.5729613900184631
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 1.1001649470999837,
+      "peak_rss_bytes": 251297792,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0008270703256130219, \"embedding_training\": 0.5729613900184631}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 4
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.000873226672410965,
+        "embedding_training": 0.5788570987060666
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 1.097869231365621,
+      "peak_rss_bytes": 250990592,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.000873226672410965, \"embedding_training\": 0.5788570987060666}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 5
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.0008148457854986191,
+        "embedding_training": 0.572586527094245
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 1.0963580273091793,
+      "peak_rss_bytes": 251092992,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0008148457854986191, \"embedding_training\": 0.572586527094245}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 6
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.0008136527612805367,
+        "embedding_training": 0.5740809598937631
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 1.0949788969010115,
+      "peak_rss_bytes": 251289600,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0008136527612805367, \"embedding_training\": 0.5740809598937631}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 7
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.0009045405313372612,
+        "embedding_training": 0.5611714441329241
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 1.0978853646665812,
+      "peak_rss_bytes": 251146240,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0009045405313372612, \"embedding_training\": 0.5611714441329241}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 1
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.0009439177811145782,
+        "embedding_training": 0.5567507967352867
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 1.0912460880354047,
+      "peak_rss_bytes": 251412480,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0009439177811145782, \"embedding_training\": 0.5567507967352867}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 2
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.0008791601285338402,
+        "embedding_training": 0.562886506319046
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 1.151519407518208,
+      "peak_rss_bytes": 251109376,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0008791601285338402, \"embedding_training\": 0.562886506319046}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 3
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.0009176591411232948,
+        "embedding_training": 0.5624147532507777
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 1.1526157660409808,
+      "peak_rss_bytes": 251289600,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0009176591411232948, \"embedding_training\": 0.5624147532507777}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 4
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.0008459035307168961,
+        "embedding_training": 0.5406406121328473
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 1.095535428263247,
+      "peak_rss_bytes": 251510784,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0008459035307168961, \"embedding_training\": 0.5406406121328473}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 5
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.0008852751925587654,
+        "embedding_training": 0.5586790544912219
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 1.095062917098403,
+      "peak_rss_bytes": 251441152,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0008852751925587654, \"embedding_training\": 0.5586790544912219}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 6
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.0008800802752375603,
+        "embedding_training": 0.5596047481521964
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 1.1598600056022406,
+      "peak_rss_bytes": 251346944,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0008800802752375603, \"embedding_training\": 0.5596047481521964}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 7
+    },
+    {
+      "implementation": "eliorc_node2vec",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.0005148556083440781,
+        "transition_and_walk_generation": 0.031230597756803036,
+        "embedding_training": 0.019698920659720898
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 0.5589339854195714,
+      "peak_rss_bytes": 121786368,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0005148556083440781, \"transition_and_walk_generation\": 0.031230597756803036, \"embedding_training\": 0.019698920659720898}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 1
+    },
+    {
+      "implementation": "eliorc_node2vec",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.0005072979256510735,
+        "transition_and_walk_generation": 0.03161866497248411,
+        "embedding_training": 0.01958610489964485
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 0.5523564117029309,
+      "peak_rss_bytes": 121970688,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0005072979256510735, \"transition_and_walk_generation\": 0.03161866497248411, \"embedding_training\": 0.01958610489964485}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 2
+    },
+    {
+      "implementation": "eliorc_node2vec",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.0005114683881402016,
+        "transition_and_walk_generation": 0.031150253489613533,
+        "embedding_training": 0.019448207691311836
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 0.5596463829278946,
+      "peak_rss_bytes": 121671680,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0005114683881402016, \"transition_and_walk_generation\": 0.031150253489613533, \"embedding_training\": 0.019448207691311836}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 3
+    },
+    {
+      "implementation": "eliorc_node2vec",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.0005113705992698669,
+        "transition_and_walk_generation": 0.031527712009847164,
+        "embedding_training": 0.01958587486296892
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 0.5639073411002755,
+      "peak_rss_bytes": 121647104,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0005113705992698669, \"transition_and_walk_generation\": 0.031527712009847164, \"embedding_training\": 0.01958587486296892}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 4
+    },
+    {
+      "implementation": "eliorc_node2vec",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.0005018832162022591,
+        "transition_and_walk_generation": 0.03136461600661278,
+        "embedding_training": 0.019461164250969887
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 0.5594819560647011,
+      "peak_rss_bytes": 121790464,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0005018832162022591, \"transition_and_walk_generation\": 0.03136461600661278, \"embedding_training\": 0.019461164250969887}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 5
+    },
+    {
+      "implementation": "eliorc_node2vec",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.0005150679498910904,
+        "transition_and_walk_generation": 0.033207197673618793,
+        "embedding_training": 0.019778749905526638
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 0.5648466646671295,
+      "peak_rss_bytes": 121942016,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0005150679498910904, \"transition_and_walk_generation\": 0.033207197673618793, \"embedding_training\": 0.019778749905526638}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 6
+    },
+    {
+      "implementation": "eliorc_node2vec",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.0005184616893529892,
+        "transition_and_walk_generation": 0.03130123019218445,
+        "embedding_training": 0.019722470082342625
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 0.5582287274301052,
+      "peak_rss_bytes": 121782272,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0005184616893529892, \"transition_and_walk_generation\": 0.03130123019218445, \"embedding_training\": 0.019722470082342625}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 7
+    },
+    {
+      "implementation": "eliorc_node2vec",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.00047673285007476807,
+        "transition_and_walk_generation": 1.0111342808231711,
+        "embedding_training": 0.019031217321753502
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 1.7058937260881066,
+      "peak_rss_bytes": 1152540672,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.00047673285007476807, \"transition_and_walk_generation\": 1.0111342808231711, \"embedding_training\": 0.019031217321753502}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 1
+    },
+    {
+      "implementation": "eliorc_node2vec",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.0005009239539504051,
+        "transition_and_walk_generation": 1.028384692966938,
+        "embedding_training": 0.014578133821487427
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 1.7604321278631687,
+      "peak_rss_bytes": 1152339968,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0005009239539504051, \"transition_and_walk_generation\": 1.028384692966938, \"embedding_training\": 0.014578133821487427}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 2
+    },
+    {
+      "implementation": "eliorc_node2vec",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.0004998203366994858,
+        "transition_and_walk_generation": 1.005869084969163,
+        "embedding_training": 0.015159914270043373
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 1.7006511213257909,
+      "peak_rss_bytes": 1152233472,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0004998203366994858, \"transition_and_walk_generation\": 1.005869084969163, \"embedding_training\": 0.015159914270043373}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 3
+    },
+    {
+      "implementation": "eliorc_node2vec",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.0004913080483675003,
+        "transition_and_walk_generation": 0.94958570972085,
+        "embedding_training": 0.014942165464162827
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 1.6413992438465357,
+      "peak_rss_bytes": 1152634880,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0004913080483675003, \"transition_and_walk_generation\": 0.94958570972085, \"embedding_training\": 0.014942165464162827}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 4
+    },
+    {
+      "implementation": "eliorc_node2vec",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.0004661744460463524,
+        "transition_and_walk_generation": 1.0094011705368757,
+        "embedding_training": 0.016056700609624386
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 1.6966252578422427,
+      "peak_rss_bytes": 1153044480,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0004661744460463524, \"transition_and_walk_generation\": 1.0094011705368757, \"embedding_training\": 0.016056700609624386}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 5
+    },
+    {
+      "implementation": "eliorc_node2vec",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.0005315626040101051,
+        "transition_and_walk_generation": 0.9715080847963691,
+        "embedding_training": 0.018976785242557526
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 1.6492086881771684,
+      "peak_rss_bytes": 1151897600,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0005315626040101051, \"transition_and_walk_generation\": 0.9715080847963691, \"embedding_training\": 0.018976785242557526}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 6
+    },
+    {
+      "implementation": "eliorc_node2vec",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.0004905862733721733,
+        "transition_and_walk_generation": 0.9720125272870064,
+        "embedding_training": 0.014508640393614769
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 1.642961640842259,
+      "peak_rss_bytes": 1152630784,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0004905862733721733, \"transition_and_walk_generation\": 0.9720125272870064, \"embedding_training\": 0.014508640393614769}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 7
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "input_conversion": 0.00010887719690799713,
+        "native_execution": 0.009440658614039421,
+        "native_reported": 0.009440658614039421
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 0.06675019953399897,
+      "peak_rss_bytes": 7852032,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"input_conversion\": 0.00010887719690799713, \"native_execution\": 0.009440658614039421, \"native_reported\": 0.009440658614039421}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 1
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "input_conversion": 0.00010357238352298737,
+        "native_execution": 0.00964752584695816,
+        "native_reported": 0.00964752584695816
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 0.07390236016362906,
+      "peak_rss_bytes": 7745536,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"input_conversion\": 0.00010357238352298737, \"native_execution\": 0.00964752584695816, \"native_reported\": 0.00964752584695816}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 2
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "input_conversion": 0.00010687019675970078,
+        "native_execution": 0.009397086687386036,
+        "native_reported": 0.009397086687386036
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 0.0754977585747838,
+      "peak_rss_bytes": 7770112,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"input_conversion\": 0.00010687019675970078, \"native_execution\": 0.009397086687386036, \"native_reported\": 0.009397086687386036}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 3
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "input_conversion": 0.00010840408504009247,
+        "native_execution": 0.009370640851557255,
+        "native_reported": 0.009370640851557255
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 0.07463561836630106,
+      "peak_rss_bytes": 7802880,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"input_conversion\": 0.00010840408504009247, \"native_execution\": 0.009370640851557255, \"native_reported\": 0.009370640851557255}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 4
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "input_conversion": 0.00010325014591217041,
+        "native_execution": 0.00943188276141882,
+        "native_reported": 0.00943188276141882
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 0.07150114048272371,
+      "peak_rss_bytes": 7811072,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"input_conversion\": 0.00010325014591217041, \"native_execution\": 0.00943188276141882, \"native_reported\": 0.00943188276141882}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 5
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "input_conversion": 0.00010789092630147934,
+        "native_execution": 0.009497159160673618,
+        "native_reported": 0.009497159160673618
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 0.07478038407862186,
+      "peak_rss_bytes": 7749632,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"input_conversion\": 0.00010789092630147934, \"native_execution\": 0.009497159160673618, \"native_reported\": 0.009497159160673618}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 6
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "input_conversion": 0.00011347886174917221,
+        "native_execution": 0.00944332405924797,
+        "native_reported": 0.00944332405924797
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 0.07553982920944691,
+      "peak_rss_bytes": 7761920,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"input_conversion\": 0.00011347886174917221, \"native_execution\": 0.00944332405924797, \"native_reported\": 0.00944332405924797}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 7
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "input_conversion": 0.00010905973613262177,
+        "native_execution": 0.026862245984375477,
+        "native_reported": 0.026862245984375477
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 0.06533641554415226,
+      "peak_rss_bytes": 7802880,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"input_conversion\": 0.00010905973613262177, \"native_execution\": 0.026862245984375477, \"native_reported\": 0.026862245984375477}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 1
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "input_conversion": 0.00011225510388612747,
+        "native_execution": 0.02264278195798397,
+        "native_reported": 0.02264278195798397
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 0.06162478681653738,
+      "peak_rss_bytes": 8114176,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"input_conversion\": 0.00011225510388612747, \"native_execution\": 0.02264278195798397, \"native_reported\": 0.02264278195798397}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 2
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "input_conversion": 0.00010267086327075958,
+        "native_execution": 0.024251596070826054,
+        "native_reported": 0.024251596070826054
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 0.05980021692812443,
+      "peak_rss_bytes": 7860224,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"input_conversion\": 0.00010267086327075958, \"native_execution\": 0.024251596070826054, \"native_reported\": 0.024251596070826054}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 3
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "input_conversion": 0.00010462570935487747,
+        "native_execution": 0.023022872395813465,
+        "native_reported": 0.023022872395813465
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 0.06031424459069967,
+      "peak_rss_bytes": 7823360,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"input_conversion\": 0.00010462570935487747, \"native_execution\": 0.023022872395813465, \"native_reported\": 0.023022872395813465}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 4
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "input_conversion": 0.00010969862341880798,
+        "native_execution": 0.023781131953001022,
+        "native_reported": 0.023781131953001022
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 0.06298468820750713,
+      "peak_rss_bytes": 7725056,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"input_conversion\": 0.00010969862341880798, \"native_execution\": 0.023781131953001022, \"native_reported\": 0.023781131953001022}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 5
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "input_conversion": 0.00010684598237276077,
+        "native_execution": 0.022696148604154587,
+        "native_reported": 0.022696148604154587
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 0.06345921289175749,
+      "peak_rss_bytes": 7794688,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"input_conversion\": 0.00010684598237276077, \"native_execution\": 0.022696148604154587, \"native_reported\": 0.022696148604154587}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 6
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "input_conversion": 0.00010894704610109329,
+        "native_execution": 0.022291691973805428,
+        "native_reported": 0.022291691973805428
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 0.0641507413238287,
+      "peak_rss_bytes": 7798784,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"input_conversion\": 0.00010894704610109329, \"native_execution\": 0.022291691973805428, \"native_reported\": 0.022291691973805428}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 7
+    },
+    {
+      "implementation": "pecanpy",
+      "dataset": "string_human_ppi",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 7.7018078519031405,
+        "transition_precompute": 2.041459083557129e-06,
+        "walk_generation": 210.34870310593396,
+        "embedding_training": 72.89565594866872
+      },
+      "embedding_rows": 19622,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 291.54558165278286,
+      "peak_rss_bytes": 930349056,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"string_human_ppi\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 7.7018078519031405, \"transition_precompute\": 2.041459083557129e-06, \"walk_generation\": 210.34870310593396, \"embedding_training\": 72.89565594866872}, \"embedding_rows\": 19622, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 1
+    },
+    {
+      "implementation": "pecanpy",
+      "dataset": "string_human_ppi",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 7.680396497249603,
+        "transition_precompute": 1.9073486328125e-06,
+        "walk_generation": 210.6720166709274,
+        "embedding_training": 76.17644015792757
+      },
+      "embedding_rows": 19622,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 295.14480524975806,
+      "peak_rss_bytes": 930365440,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"string_human_ppi\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 7.680396497249603, \"transition_precompute\": 1.9073486328125e-06, \"walk_generation\": 210.6720166709274, \"embedding_training\": 76.17644015792757}, \"embedding_rows\": 19622, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 2
+    },
+    {
+      "implementation": "pecanpy",
+      "dataset": "string_human_ppi",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 7.638881248421967,
+        "transition_precompute": 1.607462763786316e-06,
+        "walk_generation": 37.07396927475929,
+        "embedding_training": 16.532005060464144
+      },
+      "embedding_rows": 19622,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 61.90700386930257,
+      "peak_rss_bytes": 933871616,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"string_human_ppi\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 7.638881248421967, \"transition_precompute\": 1.607462763786316e-06, \"walk_generation\": 37.07396927475929, \"embedding_training\": 16.532005060464144}, \"embedding_rows\": 19622, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 1
+    },
+    {
+      "implementation": "pecanpy",
+      "dataset": "string_human_ppi",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 7.474793110974133,
+        "transition_precompute": 2.971850335597992e-06,
+        "walk_generation": 37.06586620397866,
+        "embedding_training": 16.559850172139704
+      },
+      "embedding_rows": 19622,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 61.761699825525284,
+      "peak_rss_bytes": 933380096,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"string_human_ppi\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 7.474793110974133, \"transition_precompute\": 2.971850335597992e-06, \"walk_generation\": 37.06586620397866, \"embedding_training\": 16.559850172139704}, \"embedding_rows\": 19622, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 2
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "string_human_ppi",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 1.7412704955786467,
+        "embedding_training": 8.886107693426311
+      },
+      "embedding_rows": 19622,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 12.381914535537362,
+      "peak_rss_bytes": 1970364416,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"string_human_ppi\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 1.7412704955786467, \"embedding_training\": 8.886107693426311}, \"embedding_rows\": 19622, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 1
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "string_human_ppi",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 1.740810478106141,
+        "embedding_training": 9.186417168006301
+      },
+      "embedding_rows": 19622,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 12.643772922456264,
+      "peak_rss_bytes": 1971453952,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"string_human_ppi\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 1.740810478106141, \"embedding_training\": 9.186417168006301}, \"embedding_rows\": 19622, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 2
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "string_human_ppi",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 1.8245241744443774,
+        "embedding_training": 2.578546171076596
+      },
+      "embedding_rows": 19622,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 6.178892072290182,
+      "peak_rss_bytes": 1971736576,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"string_human_ppi\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 1.8245241744443774, \"embedding_training\": 2.578546171076596}, \"embedding_rows\": 19622, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 1
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "string_human_ppi",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 1.797294302843511,
+        "embedding_training": 2.793624290265143
+      },
+      "embedding_rows": 19622,
+      "embedding_dim": 128,
+      "success": true,
+      "status": "ok",
+      "wall_clock_seconds": 6.385293299332261,
+      "peak_rss_bytes": 1969664000,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"string_human_ppi\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 1.797294302843511, \"embedding_training\": 2.793624290265143}, \"embedding_rows\": 19622, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 2
+    },
+    {
+      "implementation": "eliorc_node2vec",
+      "dataset": "string_human_ppi",
+      "workers": 1,
+      "repeat": 1,
+      "status": "oom",
+      "success": false,
+      "phase_seconds": {},
+      "wall_clock_seconds": 1503.0534902513027,
+      "peak_rss_bytes": 17010065408,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/scripts/run_adapter.py\", line 12, in <module>\n    result = run_spec(spec)\n             ^^^^^^^^^^^^^^\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/scripts/node2vec_adapters.py\", line 284, in run_spec\n    return run_eliorc(spec)\n           ^^^^^^^^^^^^^^^^\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/scripts/node2vec_adapters.py\", line 91, in run_eliorc\n    model = Node2Vec(\n            ^^^^^^^^^\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/artifacts/implementations/eliorc_node2vec/venv/lib/python3.12/site-packages/node2vec/node2vec.py\", line 73, in __init__\n    self._precompute_probabilities()\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/artifacts/implementations/eliorc_node2vec/venv/lib/python3.12/site-packages/node2vec/node2vec.py\", line 132, in _precompute_probabilities\n    unnormalized_weights = np.array(unnormalized_weights)\n                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nnumpy.core._exceptions._ArrayMemoryError: Unable to allocate 42.8 KiB for an array with shape (5475,) and data type float64\n",
+      "cpu_affinity": [
+        0
+      ],
+      "embedding_rows": null,
+      "embedding_dim": null
+    },
+    {
+      "implementation": "eliorc_node2vec",
+      "dataset": "string_human_ppi",
+      "workers": 1,
+      "repeat": 2,
+      "status": "oom",
+      "success": false,
+      "phase_seconds": {},
+      "wall_clock_seconds": 1491.6525710346177,
+      "peak_rss_bytes": 17010180096,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/scripts/run_adapter.py\", line 12, in <module>\n    result = run_spec(spec)\n             ^^^^^^^^^^^^^^\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/scripts/node2vec_adapters.py\", line 284, in run_spec\n    return run_eliorc(spec)\n           ^^^^^^^^^^^^^^^^\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/scripts/node2vec_adapters.py\", line 91, in run_eliorc\n    model = Node2Vec(\n            ^^^^^^^^^\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/artifacts/implementations/eliorc_node2vec/venv/lib/python3.12/site-packages/node2vec/node2vec.py\", line 73, in __init__\n    self._precompute_probabilities()\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/artifacts/implementations/eliorc_node2vec/venv/lib/python3.12/site-packages/node2vec/node2vec.py\", line 128, in _precompute_probabilities\n    unnormalized_weights.append(ss_weight)\nMemoryError\n",
+      "cpu_affinity": [
+        0
+      ],
+      "embedding_rows": null,
+      "embedding_dim": null
+    },
+    {
+      "implementation": "eliorc_node2vec",
+      "dataset": "string_human_ppi",
+      "workers": 8,
+      "repeat": 1,
+      "status": "oom",
+      "success": false,
+      "phase_seconds": {},
+      "wall_clock_seconds": 1420.1044466523454,
+      "peak_rss_bytes": 16446386176,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/scripts/run_adapter.py\", line 12, in <module>\n    result = run_spec(spec)\n             ^^^^^^^^^^^^^^\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/scripts/node2vec_adapters.py\", line 284, in run_spec\n    return run_eliorc(spec)\n           ^^^^^^^^^^^^^^^^\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/scripts/node2vec_adapters.py\", line 91, in run_eliorc\n    model = Node2Vec(\n            ^^^^^^^^^\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/artifacts/implementations/eliorc_node2vec/venv/lib/python3.12/site-packages/node2vec/node2vec.py\", line 73, in __init__\n    self._precompute_probabilities()\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/artifacts/implementations/eliorc_node2vec/venv/lib/python3.12/site-packages/node2vec/node2vec.py\", line 128, in _precompute_probabilities\n    unnormalized_weights.append(ss_weight)\nMemoryError\n",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "embedding_rows": null,
+      "embedding_dim": null
+    },
+    {
+      "implementation": "eliorc_node2vec",
+      "dataset": "string_human_ppi",
+      "workers": 8,
+      "repeat": 2,
+      "status": "oom",
+      "success": false,
+      "phase_seconds": {},
+      "wall_clock_seconds": 1381.6433557467535,
+      "peak_rss_bytes": 16422785024,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/scripts/run_adapter.py\", line 12, in <module>\n    result = run_spec(spec)\n             ^^^^^^^^^^^^^^\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/scripts/node2vec_adapters.py\", line 284, in run_spec\n    return run_eliorc(spec)\n           ^^^^^^^^^^^^^^^^\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/scripts/node2vec_adapters.py\", line 91, in run_eliorc\n    model = Node2Vec(\n            ^^^^^^^^^\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/artifacts/implementations/eliorc_node2vec/venv/lib/python3.12/site-packages/node2vec/node2vec.py\", line 73, in __init__\n    self._precompute_probabilities()\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/artifacts/implementations/eliorc_node2vec/venv/lib/python3.12/site-packages/node2vec/node2vec.py\", line 132, in _precompute_probabilities\n    unnormalized_weights = np.array(unnormalized_weights)\n                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nnumpy.core._exceptions._ArrayMemoryError: Unable to allocate 17.3 KiB for an array with shape (2210,) and data type float64\n",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "embedding_rows": null,
+      "embedding_dim": null
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "string_human_ppi",
+      "workers": 1,
+      "repeat": 1,
+      "status": "failed",
+      "success": false,
+      "phase_seconds": {},
+      "wall_clock_seconds": 6.988593051210046,
+      "peak_rss_bytes": 2027536384,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/scripts/run_adapter.py\", line 12, in <module>\n    result = run_spec(spec)\n             ^^^^^^^^^^^^^^\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/scripts/node2vec_adapters.py\", line 290, in run_spec\n    return run_node2vec_c(spec)\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/scripts/node2vec_adapters.py\", line 257, in run_node2vec_c\n    proc = subprocess.run(command, check=True, capture_output=True, text=True, env=env)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/remy/anaconda3/lib/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/home/remy/codex/benchmarks/node2vec_cpu/artifacts/implementations/node2vec_c/src/node2vec', '-input', '/home/remy/codex/benchmarks/node2vec_cpu/results/run_outputs/node2vec_c/string_human_ppi/workers_1/repeat_1/string_human_ppi.bcsr', '-output', '/home/remy/codex/benchmarks/node2vec_cpu/results/run_outputs/node2vec_c/string_human_ppi/workers_1/repeat_1/string_human_ppi.emb.bin', '-threads', '1', '-dim', '128', '-nwalks', '10', '-walklen', '80', '-window', '10', '-nsamples', '5', '-p', '1.0', '-q', '0.5', '-seed', '42', '-verbose', '0']' died with <Signals.SIGSEGV: 11>.\n",
+      "cpu_affinity": [
+        0
+      ],
+      "embedding_rows": null,
+      "embedding_dim": null
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "string_human_ppi",
+      "workers": 1,
+      "repeat": 2,
+      "status": "failed",
+      "success": false,
+      "phase_seconds": {},
+      "wall_clock_seconds": 7.21531614754349,
+      "peak_rss_bytes": 2061778944,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/scripts/run_adapter.py\", line 12, in <module>\n    result = run_spec(spec)\n             ^^^^^^^^^^^^^^\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/scripts/node2vec_adapters.py\", line 290, in run_spec\n    return run_node2vec_c(spec)\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/scripts/node2vec_adapters.py\", line 257, in run_node2vec_c\n    proc = subprocess.run(command, check=True, capture_output=True, text=True, env=env)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/remy/anaconda3/lib/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/home/remy/codex/benchmarks/node2vec_cpu/artifacts/implementations/node2vec_c/src/node2vec', '-input', '/home/remy/codex/benchmarks/node2vec_cpu/results/run_outputs/node2vec_c/string_human_ppi/workers_1/repeat_2/string_human_ppi.bcsr', '-output', '/home/remy/codex/benchmarks/node2vec_cpu/results/run_outputs/node2vec_c/string_human_ppi/workers_1/repeat_2/string_human_ppi.emb.bin', '-threads', '1', '-dim', '128', '-nwalks', '10', '-walklen', '80', '-window', '10', '-nsamples', '5', '-p', '1.0', '-q', '0.5', '-seed', '42', '-verbose', '0']' died with <Signals.SIGSEGV: 11>.\n",
+      "cpu_affinity": [
+        0
+      ],
+      "embedding_rows": null,
+      "embedding_dim": null
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "string_human_ppi",
+      "workers": 8,
+      "repeat": 1,
+      "status": "failed",
+      "success": false,
+      "phase_seconds": {},
+      "wall_clock_seconds": 6.994139010086656,
+      "peak_rss_bytes": 1987457024,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/scripts/run_adapter.py\", line 12, in <module>\n    result = run_spec(spec)\n             ^^^^^^^^^^^^^^\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/scripts/node2vec_adapters.py\", line 290, in run_spec\n    return run_node2vec_c(spec)\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/scripts/node2vec_adapters.py\", line 257, in run_node2vec_c\n    proc = subprocess.run(command, check=True, capture_output=True, text=True, env=env)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/remy/anaconda3/lib/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/home/remy/codex/benchmarks/node2vec_cpu/artifacts/implementations/node2vec_c/src/node2vec', '-input', '/home/remy/codex/benchmarks/node2vec_cpu/results/run_outputs/node2vec_c/string_human_ppi/workers_8/repeat_1/string_human_ppi.bcsr', '-output', '/home/remy/codex/benchmarks/node2vec_cpu/results/run_outputs/node2vec_c/string_human_ppi/workers_8/repeat_1/string_human_ppi.emb.bin', '-threads', '8', '-dim', '128', '-nwalks', '10', '-walklen', '80', '-window', '10', '-nsamples', '5', '-p', '1.0', '-q', '0.5', '-seed', '42', '-verbose', '0']' died with <Signals.SIGSEGV: 11>.\n",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "embedding_rows": null,
+      "embedding_dim": null
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "string_human_ppi",
+      "workers": 8,
+      "repeat": 2,
+      "status": "failed",
+      "success": false,
+      "phase_seconds": {},
+      "wall_clock_seconds": 6.8674320271238685,
+      "peak_rss_bytes": 2061754368,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/scripts/run_adapter.py\", line 12, in <module>\n    result = run_spec(spec)\n             ^^^^^^^^^^^^^^\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/scripts/node2vec_adapters.py\", line 290, in run_spec\n    return run_node2vec_c(spec)\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/scripts/node2vec_adapters.py\", line 257, in run_node2vec_c\n    proc = subprocess.run(command, check=True, capture_output=True, text=True, env=env)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/remy/anaconda3/lib/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/home/remy/codex/benchmarks/node2vec_cpu/artifacts/implementations/node2vec_c/src/node2vec', '-input', '/home/remy/codex/benchmarks/node2vec_cpu/results/run_outputs/node2vec_c/string_human_ppi/workers_8/repeat_2/string_human_ppi.bcsr', '-output', '/home/remy/codex/benchmarks/node2vec_cpu/results/run_outputs/node2vec_c/string_human_ppi/workers_8/repeat_2/string_human_ppi.emb.bin', '-threads', '8', '-dim', '128', '-nwalks', '10', '-walklen', '80', '-window', '10', '-nsamples', '5', '-p', '1.0', '-q', '0.5', '-seed', '42', '-verbose', '0']' died with <Signals.SIGSEGV: 11>.\n",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "embedding_rows": null,
+      "embedding_dim": null
+    }
+  ],
+  "summaries": [
+    {
+      "dataset": "karate",
+      "implementation": "eliorc_node2vec",
+      "workers": 1,
+      "repeats": 7,
+      "status": "ok",
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "wall_clock_seconds": {
+        "mean": 0.5596287813303726,
+        "stdev": 0.004100497936734192,
+        "min": 0.5523564117029309,
+        "max": 0.5648466646671295
+      },
+      "peak_rss_bytes": {
+        "mean": 121798656,
+        "stdev": 122286.9243269015,
+        "min": 121647104,
+        "max": 121970688
+      },
+      "phase_seconds": {
+        "embedding_training": {
+          "mean": 0.019611641764640808,
+          "stdev": 0.00012812487100637856,
+          "min": 0.019448207691311836,
+          "max": 0.019778749905526638
+        },
+        "graph_load": {
+          "mean": 0.0005114864824073655,
+          "stdev": 5.516821498223485e-06,
+          "min": 0.0005018832162022591,
+          "max": 0.0005184616893529892
+        },
+        "transition_and_walk_generation": {
+          "mean": 0.03162861030016627,
+          "stdev": 0.0007148808076832827,
+          "min": 0.031150253489613533,
+          "max": 0.033207197673618793
+        }
+      },
+      "largest_phase": "transition_and_walk_generation (0.032s)"
+    },
+    {
+      "dataset": "karate",
+      "implementation": "eliorc_node2vec",
+      "workers": 8,
+      "repeats": 7,
+      "status": "ok",
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "wall_clock_seconds": {
+        "mean": 1.685310257997896,
+        "stdev": 0.04369449180029248,
+        "min": 1.6413992438465357,
+        "max": 1.7604321278631687
+      },
+      "peak_rss_bytes": {
+        "mean": 1152474550.857143,
+        "stdev": 362493.5205726343,
+        "min": 1151897600,
+        "max": 1153044480
+      },
+      "phase_seconds": {
+        "embedding_training": {
+          "mean": 0.01617907958903483,
+          "stdev": 0.001995781891085897,
+          "min": 0.014508640393614769,
+          "max": 0.019031217321753502
+        },
+        "graph_load": {
+          "mean": 0.0004938726446458272,
+          "stdev": 2.0752386185561347e-05,
+          "min": 0.0004661744460463524,
+          "max": 0.0005315626040101051
+        },
+        "transition_and_walk_generation": {
+          "mean": 0.9925565073000533,
+          "stdev": 0.028288220782621377,
+          "min": 0.94958570972085,
+          "max": 1.028384692966938
+        }
+      },
+      "largest_phase": "transition_and_walk_generation (0.993s)"
+    },
+    {
+      "dataset": "karate",
+      "implementation": "fastnode2vec",
+      "workers": 1,
+      "repeats": 7,
+      "status": "ok",
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "wall_clock_seconds": {
+        "mean": 1.0988322580233216,
+        "stdev": 0.0025701341944189787,
+        "min": 1.0949788969010115,
+        "max": 1.1024101711809635
+      },
+      "peak_rss_bytes": {
+        "mean": 251018093.7142857,
+        "stdev": 217688.87193554803,
+        "min": 250777600,
+        "max": 251297792
+      },
+      "phase_seconds": {
+        "embedding_training": {
+          "mean": 0.5740531253229294,
+          "stdev": 0.003255311092637837,
+          "min": 0.5706689842045307,
+          "max": 0.5788570987060666
+        },
+        "graph_load": {
+          "mean": 0.0008367784321308136,
+          "stdev": 2.5358464620254014e-05,
+          "min": 0.0008136527612805367,
+          "max": 0.000873226672410965
+        }
+      },
+      "largest_phase": "embedding_training (0.574s)"
+    },
+    {
+      "dataset": "karate",
+      "implementation": "fastnode2vec",
+      "workers": 8,
+      "repeats": 7,
+      "status": "ok",
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "wall_clock_seconds": {
+        "mean": 1.1205321396035808,
+        "stdev": 0.032094436191099314,
+        "min": 1.0912460880354047,
+        "max": 1.1598600056022406
+      },
+      "peak_rss_bytes": {
+        "mean": 251322368,
+        "stdev": 150440.8999707194,
+        "min": 251109376,
+        "max": 251510784
+      },
+      "phase_seconds": {
+        "embedding_training": {
+          "mean": 0.5574497021734715,
+          "stdev": 0.007716340257609802,
+          "min": 0.5406406121328473,
+          "max": 0.562886506319046
+        },
+        "graph_load": {
+          "mean": 0.0008937909400888852,
+          "stdev": 3.1532284602776746e-05,
+          "min": 0.0008459035307168961,
+          "max": 0.0009439177811145782
+        }
+      },
+      "largest_phase": "embedding_training (0.557s)"
+    },
+    {
+      "dataset": "karate",
+      "implementation": "node2vec_c",
+      "workers": 1,
+      "repeats": 7,
+      "status": "ok",
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "wall_clock_seconds": {
+        "mean": 0.07322961291564363,
+        "stdev": 0.0031698141418624167,
+        "min": 0.06675019953399897,
+        "max": 0.07553982920944691
+      },
+      "peak_rss_bytes": {
+        "mean": 7784740.571428572,
+        "stdev": 38847.786615872734,
+        "min": 7745536,
+        "max": 7852032
+      },
+      "phase_seconds": {
+        "input_conversion": {
+          "mean": 0.00010747768517051424,
+          "stdev": 3.4759710799177717e-06,
+          "min": 0.00010325014591217041,
+          "max": 0.00011347886174917221
+        },
+        "native_execution": {
+          "mean": 0.00946118256875447,
+          "stdev": 9.12166421658507e-05,
+          "min": 0.009370640851557255,
+          "max": 0.00964752584695816
+        },
+        "native_reported": {
+          "mean": 0.00946118256875447,
+          "stdev": 9.12166421658507e-05,
+          "min": 0.009370640851557255,
+          "max": 0.00964752584695816
+        }
+      },
+      "largest_phase": "native_execution (0.009s)"
+    },
+    {
+      "dataset": "karate",
+      "implementation": "node2vec_c",
+      "workers": 8,
+      "repeats": 7,
+      "status": "ok",
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "wall_clock_seconds": {
+        "mean": 0.062524329471801,
+        "stdev": 0.002031150006199527,
+        "min": 0.05980021692812443,
+        "max": 0.06533641554415226
+      },
+      "peak_rss_bytes": {
+        "mean": 7845595.428571428,
+        "stdev": 125154.01880730418,
+        "min": 7725056,
+        "max": 8114176
+      },
+      "phase_seconds": {
+        "input_conversion": {
+          "mean": 0.00010772900921957833,
+          "stdev": 3.2561328773102633e-06,
+          "min": 0.00010267086327075958,
+          "max": 0.00011225510388612747
+        },
+        "native_execution": {
+          "mean": 0.023649781277137145,
+          "stdev": 0.0015737560032327085,
+          "min": 0.022291691973805428,
+          "max": 0.026862245984375477
+        },
+        "native_reported": {
+          "mean": 0.023649781277137145,
+          "stdev": 0.0015737560032327085,
+          "min": 0.022291691973805428,
+          "max": 0.026862245984375477
+        }
+      },
+      "largest_phase": "native_execution (0.024s)"
+    },
+    {
+      "dataset": "karate",
+      "implementation": "pecanpy",
+      "workers": 1,
+      "repeats": 7,
+      "status": "ok",
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "wall_clock_seconds": {
+        "mean": 6.284992367694421,
+        "stdev": 0.021201994081617766,
+        "min": 6.237514181062579,
+        "max": 6.298535797744989
+      },
+      "peak_rss_bytes": {
+        "mean": 343791908.5714286,
+        "stdev": 124189.59293872298,
+        "min": 343629824,
+        "max": 344006656
+      },
+      "phase_seconds": {
+        "embedding_training": {
+          "mean": 0.013956960024578231,
+          "stdev": 0.00018135345346651129,
+          "min": 0.013766282238066196,
+          "max": 0.014261530712246895
+        },
+        "graph_load": {
+          "mean": 0.0002151115664413997,
+          "stdev": 4.809250603775906e-06,
+          "min": 0.00020982977002859116,
+          "max": 0.00022507179528474808
+        },
+        "transition_precompute": {
+          "mean": 2.9395381854847074,
+          "stdev": 0.009411668927954302,
+          "min": 2.9288844978436828,
+          "max": 2.952050074003637
+        },
+        "walk_generation": {
+          "mean": 2.740831129785095,
+          "stdev": 0.002750174715519591,
+          "min": 2.736436084844172,
+          "max": 2.7455147076398134
+        }
+      },
+      "largest_phase": "transition_precompute (2.940s)"
+    },
+    {
+      "dataset": "karate",
+      "implementation": "pecanpy",
+      "workers": 8,
+      "repeats": 7,
+      "status": "ok",
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "wall_clock_seconds": {
+        "mean": 6.217853383693312,
+        "stdev": 0.028661228598476522,
+        "min": 6.180921827442944,
+        "max": 6.247199763543904
+      },
+      "peak_rss_bytes": {
+        "mean": 344760320,
+        "stdev": 162245.03660821184,
+        "min": 344616960,
+        "max": 345059328
+      },
+      "phase_seconds": {
+        "embedding_training": {
+          "mean": 0.012727593603943075,
+          "stdev": 0.000856963641324686,
+          "min": 0.01173549797385931,
+          "max": 0.013691999018192291
+        },
+        "graph_load": {
+          "mean": 0.00020617712289094925,
+          "stdev": 6.8575389882885e-06,
+          "min": 0.00019812211394309998,
+          "max": 0.00021399464458227158
+        },
+        "transition_precompute": {
+          "mean": 2.884104096862887,
+          "stdev": 0.0188828622535494,
+          "min": 2.859210246242583,
+          "max": 2.903220503591001
+        },
+        "walk_generation": {
+          "mean": 2.6943386793136597,
+          "stdev": 0.01226705658147933,
+          "min": 2.677291098050773,
+          "max": 2.7065594606101513
+        }
+      },
+      "largest_phase": "transition_precompute (2.884s)"
+    },
+    {
+      "dataset": "string_human_ppi",
+      "implementation": "eliorc_node2vec",
+      "workers": 1,
+      "repeats": 2,
+      "status": "oom",
+      "embedding_rows": null,
+      "embedding_dim": null,
+      "wall_clock_seconds": {
+        "mean": 1497.3530306429602,
+        "stdev": 8.061667289877983,
+        "min": 1491.6525710346177,
+        "max": 1503.0534902513027
+      },
+      "peak_rss_bytes": {
+        "mean": 17010122752,
+        "stdev": 81096.66252072276,
+        "min": 17010065408,
+        "max": 17010180096
+      },
+      "phase_seconds": {},
+      "largest_phase": "oom"
+    },
+    {
+      "dataset": "string_human_ppi",
+      "implementation": "eliorc_node2vec",
+      "workers": 8,
+      "repeats": 2,
+      "status": "oom",
+      "embedding_rows": null,
+      "embedding_dim": null,
+      "wall_clock_seconds": {
+        "mean": 1400.8739011995494,
+        "stdev": 27.196098191176247,
+        "min": 1381.6433557467535,
+        "max": 1420.1044466523454
+      },
+      "peak_rss_bytes": {
+        "mean": 16434585600,
+        "stdev": 16688534.623014448,
+        "min": 16422785024,
+        "max": 16446386176
+      },
+      "phase_seconds": {},
+      "largest_phase": "oom"
+    },
+    {
+      "dataset": "string_human_ppi",
+      "implementation": "fastnode2vec",
+      "workers": 1,
+      "repeats": 2,
+      "status": "ok",
+      "embedding_rows": 19622,
+      "embedding_dim": 128,
+      "wall_clock_seconds": {
+        "mean": 12.512843728996813,
+        "stdev": 0.18516184110092662,
+        "min": 12.381914535537362,
+        "max": 12.643772922456264
+      },
+      "peak_rss_bytes": {
+        "mean": 1970909184,
+        "stdev": 770418.2939468663,
+        "min": 1970364416,
+        "max": 1971453952
+      },
+      "phase_seconds": {
+        "embedding_training": {
+          "mean": 9.036262430716306,
+          "stdev": 0.21235086593007999,
+          "min": 8.886107693426311,
+          "max": 9.186417168006301
+        },
+        "graph_load": {
+          "mean": 1.7410404868423939,
+          "stdev": 0.00032528147427298435,
+          "min": 1.740810478106141,
+          "max": 1.7412704955786467
+        }
+      },
+      "largest_phase": "embedding_training (9.036s)"
+    },
+    {
+      "dataset": "string_human_ppi",
+      "implementation": "fastnode2vec",
+      "workers": 8,
+      "repeats": 2,
+      "status": "ok",
+      "embedding_rows": 19622,
+      "embedding_dim": 128,
+      "wall_clock_seconds": {
+        "mean": 6.282092685811222,
+        "stdev": 0.14594770728667825,
+        "min": 6.178892072290182,
+        "max": 6.385293299332261
+      },
+      "peak_rss_bytes": {
+        "mean": 1970700288,
+        "stdev": 1465532.5441244899,
+        "min": 1969664000,
+        "max": 1971736576
+      },
+      "phase_seconds": {
+        "embedding_training": {
+          "mean": 2.6860852306708694,
+          "stdev": 0.15208319656307018,
+          "min": 2.578546171076596,
+          "max": 2.793624290265143
+        },
+        "graph_load": {
+          "mean": 1.8109092386439443,
+          "stdev": 0.019254426859811564,
+          "min": 1.797294302843511,
+          "max": 1.8245241744443774
+        }
+      },
+      "largest_phase": "embedding_training (2.686s)"
+    },
+    {
+      "dataset": "string_human_ppi",
+      "implementation": "node2vec_c",
+      "workers": 1,
+      "repeats": 2,
+      "status": "failed",
+      "embedding_rows": null,
+      "embedding_dim": null,
+      "wall_clock_seconds": {
+        "mean": 7.101954599376768,
+        "stdev": 0.1603174388689892,
+        "min": 6.988593051210046,
+        "max": 7.21531614754349
+      },
+      "peak_rss_bytes": {
+        "mean": 2044657664,
+        "stdev": 24213146.381187227,
+        "min": 2027536384,
+        "max": 2061778944
+      },
+      "phase_seconds": {},
+      "largest_phase": "failed"
+    },
+    {
+      "dataset": "string_human_ppi",
+      "implementation": "node2vec_c",
+      "workers": 8,
+      "repeats": 2,
+      "status": "failed",
+      "embedding_rows": null,
+      "embedding_dim": null,
+      "wall_clock_seconds": {
+        "mean": 6.930785518605262,
+        "stdev": 0.08959536687667514,
+        "min": 6.8674320271238685,
+        "max": 6.994139010086656
+      },
+      "peak_rss_bytes": {
+        "mean": 2024605696,
+        "stdev": 52536155.76654965,
+        "min": 1987457024,
+        "max": 2061754368
+      },
+      "phase_seconds": {},
+      "largest_phase": "failed"
+    },
+    {
+      "dataset": "string_human_ppi",
+      "implementation": "pecanpy",
+      "workers": 1,
+      "repeats": 2,
+      "status": "ok",
+      "embedding_rows": 19622,
+      "embedding_dim": 128,
+      "wall_clock_seconds": {
+        "mean": 293.34519345127046,
+        "stdev": 2.5450354124278065,
+        "min": 291.54558165278286,
+        "max": 295.14480524975806
+      },
+      "peak_rss_bytes": {
+        "mean": 930357248,
+        "stdev": 11585.237502960395,
+        "min": 930349056,
+        "max": 930365440
+      },
+      "phase_seconds": {
+        "embedding_training": {
+          "mean": 74.53604805329815,
+          "stdev": 2.3198647619766812,
+          "min": 72.89565594866872,
+          "max": 76.17644015792757
+        },
+        "graph_load": {
+          "mean": 7.691102174576372,
+          "stdev": 0.015140114069906348,
+          "min": 7.680396497249603,
+          "max": 7.7018078519031405
+        },
+        "transition_precompute": {
+          "mean": 1.9744038581848145e-06,
+          "stdev": 9.483040914951157e-08,
+          "min": 1.9073486328125e-06,
+          "max": 2.041459083557129e-06
+        },
+        "walk_generation": {
+          "mean": 210.51035988843068,
+          "stdev": 0.22861721425645978,
+          "min": 210.34870310593396,
+          "max": 210.6720166709274
+        }
+      },
+      "largest_phase": "walk_generation (210.510s)"
+    },
+    {
+      "dataset": "string_human_ppi",
+      "implementation": "pecanpy",
+      "workers": 8,
+      "repeats": 2,
+      "status": "ok",
+      "embedding_rows": 19622,
+      "embedding_dim": 128,
+      "wall_clock_seconds": {
+        "mean": 61.83435184741393,
+        "stdev": 0.1027454746887466,
+        "min": 61.761699825525284,
+        "max": 61.90700386930257
+      },
+      "peak_rss_bytes": {
+        "mean": 933625856,
+        "stdev": 347557.12508881185,
+        "min": 933380096,
+        "max": 933871616
+      },
+      "phase_seconds": {
+        "embedding_training": {
+          "mean": 16.545927616301924,
+          "stdev": 0.01968946728868552,
+          "min": 16.532005060464144,
+          "max": 16.559850172139704
+        },
+        "graph_load": {
+          "mean": 7.55683717969805,
+          "stdev": 0.1160278347016337,
+          "min": 7.474793110974133,
+          "max": 7.638881248421967
+        },
+        "transition_precompute": {
+          "mean": 2.289656549692154e-06,
+          "stdev": 9.647677041946838e-07,
+          "min": 1.607462763786316e-06,
+          "max": 2.971850335597992e-06
+        },
+        "walk_generation": {
+          "mean": 37.069917739368975,
+          "stdev": 0.005729736297421495,
+          "min": 37.06586620397866,
+          "max": 37.07396927475929
+        }
+      },
+      "largest_phase": "walk_generation (37.070s)"
+    }
+  ]
+}
