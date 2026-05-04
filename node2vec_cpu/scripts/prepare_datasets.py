@@ -11,7 +11,7 @@ RAW_DIR = DATA_DIR / "raw"
 GENERATED_DIR = DATA_DIR / "generated"
 DATASETS_JSON = DATA_DIR / "datasets.json"
 
-SNAP_CA_HEPTH_URL = "https://snap.stanford.edu/data/ca-HepTh.txt.gz"
+STRING_HUMAN_PPI_URL = "https://stringdb-downloads.org/download/protein.links.v12.0/9606.protein.links.v12.0.txt.gz"
 
 
 KARATE_EDGES: list[tuple[int, int]] = [
@@ -46,16 +46,20 @@ def density(num_nodes: int, num_edges: int) -> float:
     return (2.0 * num_edges) / (num_nodes * (num_nodes - 1))
 
 
-def normalize_snap_edges(raw_gz: Path) -> list[tuple[int, int]]:
+def normalize_string_edges(raw_gz: Path) -> list[tuple[str, str]]:
     edges: set[tuple[int, int]] = set()
     with gzip.open(raw_gz, "rt") as handle:
+        header = True
         for line in handle:
             line = line.strip()
-            if not line or line.startswith("#"):
+            if not line:
                 continue
-            left, right = line.split()
-            src = int(left)
-            dst = int(right)
+            if header:
+                header = False
+                continue
+            protein1, protein2, _score = line.split()
+            src = protein1
+            dst = protein2
             if src == dst:
                 continue
             edge = (src, dst) if src < dst else (dst, src)
@@ -65,7 +69,7 @@ def normalize_snap_edges(raw_gz: Path) -> list[tuple[int, int]]:
 
 def write_dataset(
     name: str,
-    edges: list[tuple[int, int]],
+    edges: list[tuple[str, str]] | list[tuple[int, int]],
     source: str,
     description: str,
 ) -> dict:
@@ -112,8 +116,8 @@ def main() -> None:
     if args.force and DATASETS_JSON.exists():
         DATASETS_JSON.unlink()
 
-    snap_gz = RAW_DIR / "ca-HepTh.txt.gz"
-    maybe_download(SNAP_CA_HEPTH_URL, snap_gz)
+    string_gz = RAW_DIR / "9606.protein.links.v12.0.txt.gz"
+    maybe_download(STRING_HUMAN_PPI_URL, string_gz)
 
     karate = write_dataset(
         name="karate",
@@ -122,15 +126,15 @@ def main() -> None:
         description="Small benchmark graph based on Zachary's karate club network.",
     )
 
-    ca_hepth_edges = normalize_snap_edges(snap_gz)
-    ca_hepth = write_dataset(
-        name="ca_hepth",
-        edges=ca_hepth_edges,
-        source=SNAP_CA_HEPTH_URL,
-        description="SNAP ca-HepTh collaboration network.",
+    string_human_edges = normalize_string_edges(string_gz)
+    string_human = write_dataset(
+        name="string_human_ppi",
+        edges=string_human_edges,
+        source=STRING_HUMAN_PPI_URL,
+        description="STRING v12.0 human protein-protein interaction network.",
     )
 
-    DATASETS_JSON.write_text(json.dumps({"datasets": [karate, ca_hepth]}, indent=2) + "\n")
+    DATASETS_JSON.write_text(json.dumps({"datasets": [karate, string_human]}, indent=2) + "\n")
     print(f"Wrote dataset metadata to {DATASETS_JSON}")
 
 

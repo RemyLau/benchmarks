@@ -3,7 +3,7 @@
 This benchmark compares several CPU-only `node2vec` implementations on two datasets:
 
 - Karate club as the small benchmark.
-- SNAP `ca-HepTh` as the larger sparse benchmark.
+- STRING v12.0 human PPI as the larger benchmark.
 
 The benchmark tracks:
 
@@ -49,3 +49,4 @@ python scripts/benchmark_node2vec.py --workers-set 1,8 --small-repeats 7 --large
 - The harness pins worker processes to either CPU `0` or CPUs `0-7`.
 - Single-core runs are seeded for determinism where supported. Multi-core runs may still vary slightly for implementations that use concurrent embedding updates.
 - `node2vec-c` requires a custom binary CSR input. This benchmark generates that format locally and reports conversion time separately.
+- Each benchmark worker is capped at `32 GB` virtual memory. Runs that exceed the cap are killed and marked as `oom`.

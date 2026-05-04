@@ -38,8 +38,8 @@ def _read_edgelist(path: str) -> list[tuple[str, str]]:
 
 
 def _write_bcsr(input_edg: str, output_path: str) -> tuple[int, int]:
-    adjacency: dict[int, set[int]] = {}
-    nodes: set[int] = set()
+    adjacency: dict[str, set[str]] = {}
+    nodes: set[str] = set()
 
     with open(input_edg) as handle:
         for line in handle:
@@ -47,8 +47,8 @@ def _write_bcsr(input_edg: str, output_path: str) -> tuple[int, int]:
             if not line:
                 continue
             src_str, dst_str = line.split("\t")
-            src = int(src_str)
-            dst = int(dst_str)
+            src = src_str
+            dst = dst_str
             if src == dst:
                 continue
             adjacency.setdefault(src, set()).add(dst)
@@ -84,7 +84,7 @@ def run_eliorc(spec: dict) -> dict:
     data_path = spec["dataset"]["paths"]["edg"]
 
     start = time.perf_counter()
-    graph = nx.read_edgelist(data_path, delimiter="\t", nodetype=int, data=False, create_using=nx.Graph())
+    graph = nx.read_edgelist(data_path, delimiter="\t", data=False, create_using=nx.Graph())
     graph_load = time.perf_counter() - start
 
     start = time.perf_counter()

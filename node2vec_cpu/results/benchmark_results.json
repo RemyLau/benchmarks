@@ -12,853 +12,264 @@
   },
   "runs": [
     {
-      "implementation": "pecanpy",
-      "dataset": "karate",
+      "implementation": "eliorc_node2vec",
+      "dataset": "ca_hepth",
       "workers": 1,
       "phase_seconds": {
-        "graph_load": 0.0002088760957121849,
-        "transition_precompute": 2.937476271763444,
-        "walk_generation": 2.747712298296392,
-        "embedding_training": 0.014037320390343666
+        "graph_load": 0.035186924040317535,
+        "transition_and_walk_generation": 11.772579407319427,
+        "embedding_training": 37.364276176318526
       },
-      "embedding_rows": 34,
+      "embedding_rows": 9875,
       "embedding_dim": 128,
       "success": true,
-      "wall_clock_seconds": 6.291736495681107,
-      "peak_rss_bytes": 343638016,
-      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0002088760957121849, \"transition_precompute\": 2.937476271763444, \"walk_generation\": 2.747712298296392, \"embedding_training\": 0.014037320390343666}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "wall_clock_seconds": 49.695108599960804,
+      "peak_rss_bytes": 623620096,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"ca_hepth\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.035186924040317535, \"transition_and_walk_generation\": 11.772579407319427, \"embedding_training\": 37.364276176318526}, \"embedding_rows\": 9875, \"embedding_dim\": 128, \"success\": true}\n",
       "stderr": "",
       "cpu_affinity": [
         0
       ],
-      "repeat": 1
-    },
-    {
-      "implementation": "pecanpy",
-      "dataset": "karate",
-      "workers": 1,
-      "phase_seconds": {
-        "graph_load": 0.00021850597113370895,
-        "transition_precompute": 2.9465457275509834,
-        "walk_generation": 2.7411232190206647,
-        "embedding_training": 0.014337527565658092
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 6.298414335586131,
-      "peak_rss_bytes": 343752704,
-      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.00021850597113370895, \"transition_precompute\": 2.9465457275509834, \"walk_generation\": 2.7411232190206647, \"embedding_training\": 0.014337527565658092}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0
-      ],
-      "repeat": 2
-    },
-    {
-      "implementation": "pecanpy",
-      "dataset": "karate",
-      "workers": 1,
-      "phase_seconds": {
-        "graph_load": 0.00021242070943117142,
-        "transition_precompute": 2.958830324932933,
-        "walk_generation": 2.7343736849725246,
-        "embedding_training": 0.013964533805847168
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 6.28959331754595,
-      "peak_rss_bytes": 343764992,
-      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.00021242070943117142, \"transition_precompute\": 2.958830324932933, \"walk_generation\": 2.7343736849725246, \"embedding_training\": 0.013964533805847168}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0
-      ],
-      "repeat": 3
-    },
-    {
-      "implementation": "pecanpy",
-      "dataset": "karate",
-      "workers": 1,
-      "phase_seconds": {
-        "graph_load": 0.00020875036716461182,
-        "transition_precompute": 2.937787214294076,
-        "walk_generation": 2.737122917547822,
-        "embedding_training": 0.013883454725146294
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 6.289168634451926,
-      "peak_rss_bytes": 343818240,
-      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.00020875036716461182, \"transition_precompute\": 2.937787214294076, \"walk_generation\": 2.737122917547822, \"embedding_training\": 0.013883454725146294}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0
-      ],
-      "repeat": 4
-    },
-    {
-      "implementation": "pecanpy",
-      "dataset": "karate",
-      "workers": 1,
-      "phase_seconds": {
-        "graph_load": 0.00020794011652469635,
-        "transition_precompute": 2.9502403186634183,
-        "walk_generation": 2.7611768702045083,
-        "embedding_training": 0.01399601437151432
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 6.2955399146303535,
-      "peak_rss_bytes": 343867392,
-      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.00020794011652469635, \"transition_precompute\": 2.9502403186634183, \"walk_generation\": 2.7611768702045083, \"embedding_training\": 0.01399601437151432}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0
-      ],
-      "repeat": 5
-    },
-    {
-      "implementation": "pecanpy",
-      "dataset": "karate",
-      "workers": 1,
-      "phase_seconds": {
-        "graph_load": 0.00021217763423919678,
-        "transition_precompute": 2.9568780343979597,
-        "walk_generation": 2.761516329832375,
-        "embedding_training": 0.014026758261024952
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 6.292579773813486,
-      "peak_rss_bytes": 343855104,
-      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.00021217763423919678, \"transition_precompute\": 2.9568780343979597, \"walk_generation\": 2.761516329832375, \"embedding_training\": 0.014026758261024952}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0
-      ],
-      "repeat": 6
-    },
-    {
-      "implementation": "pecanpy",
-      "dataset": "karate",
-      "workers": 1,
-      "phase_seconds": {
-        "graph_load": 0.00021803658455610275,
-        "transition_precompute": 2.945698020979762,
-        "walk_generation": 2.727154274471104,
-        "embedding_training": 0.013935740105807781
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 6.284454279579222,
-      "peak_rss_bytes": 343752704,
-      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.00021803658455610275, \"transition_precompute\": 2.945698020979762, \"walk_generation\": 2.727154274471104, \"embedding_training\": 0.013935740105807781}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0
-      ],
-      "repeat": 7
-    },
-    {
-      "implementation": "pecanpy",
-      "dataset": "karate",
-      "workers": 8,
-      "phase_seconds": {
-        "graph_load": 0.00022131111472845078,
-        "transition_precompute": 2.9246738916262984,
-        "walk_generation": 2.6333110723644495,
-        "embedding_training": 0.01307247020304203
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 6.167174053378403,
-      "peak_rss_bytes": 344993792,
-      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.00022131111472845078, \"transition_precompute\": 2.9246738916262984, \"walk_generation\": 2.6333110723644495, \"embedding_training\": 0.01307247020304203}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
-      "repeat": 1
-    },
-    {
-      "implementation": "pecanpy",
-      "dataset": "karate",
-      "workers": 8,
-      "phase_seconds": {
-        "graph_load": 0.00020574778318405151,
-        "transition_precompute": 2.907952315174043,
-        "walk_generation": 2.709767732769251,
-        "embedding_training": 0.012530003674328327
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 6.2358062863349915,
-      "peak_rss_bytes": 344915968,
-      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.00020574778318405151, \"transition_precompute\": 2.907952315174043, \"walk_generation\": 2.709767732769251, \"embedding_training\": 0.012530003674328327}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
-      "repeat": 2
-    },
-    {
-      "implementation": "pecanpy",
-      "dataset": "karate",
-      "workers": 8,
-      "phase_seconds": {
-        "graph_load": 0.00022444222122430801,
-        "transition_precompute": 2.921718994155526,
-        "walk_generation": 2.7154211699962616,
-        "embedding_training": 0.011895774863660336
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 6.296479380689561,
-      "peak_rss_bytes": 344588288,
-      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.00022444222122430801, \"transition_precompute\": 2.921718994155526, \"walk_generation\": 2.7154211699962616, \"embedding_training\": 0.011895774863660336}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
-      "repeat": 3
-    },
-    {
-      "implementation": "pecanpy",
-      "dataset": "karate",
-      "workers": 8,
-      "phase_seconds": {
-        "graph_load": 0.0002137431874871254,
-        "transition_precompute": 2.89753305260092,
-        "walk_generation": 2.6931468714028597,
-        "embedding_training": 0.011893605813384056
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 6.245335964486003,
-      "peak_rss_bytes": 344784896,
-      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0002137431874871254, \"transition_precompute\": 2.89753305260092, \"walk_generation\": 2.6931468714028597, \"embedding_training\": 0.011893605813384056}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
-      "repeat": 4
-    },
-    {
-      "implementation": "pecanpy",
-      "dataset": "karate",
-      "workers": 8,
-      "phase_seconds": {
-        "graph_load": 0.00022012367844581604,
-        "transition_precompute": 2.8878964465111494,
-        "walk_generation": 2.7218930888921022,
-        "embedding_training": 0.013355174101889133
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 6.237285114824772,
-      "peak_rss_bytes": 344989696,
-      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.00022012367844581604, \"transition_precompute\": 2.8878964465111494, \"walk_generation\": 2.7218930888921022, \"embedding_training\": 0.013355174101889133}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
-      "repeat": 5
-    },
-    {
-      "implementation": "pecanpy",
-      "dataset": "karate",
-      "workers": 8,
-      "phase_seconds": {
-        "graph_load": 0.00021397974342107773,
-        "transition_precompute": 2.8810111433267593,
-        "walk_generation": 2.6849925806745887,
-        "embedding_training": 0.013360784389078617
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 6.1700902776792645,
-      "peak_rss_bytes": 344866816,
-      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.00021397974342107773, \"transition_precompute\": 2.8810111433267593, \"walk_generation\": 2.6849925806745887, \"embedding_training\": 0.013360784389078617}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
-      "repeat": 6
-    },
-    {
-      "implementation": "pecanpy",
-      "dataset": "karate",
-      "workers": 8,
-      "phase_seconds": {
-        "graph_load": 0.0002209693193435669,
-        "transition_precompute": 2.8914381098002195,
-        "walk_generation": 2.707711678929627,
-        "embedding_training": 0.013978593982756138
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 6.230519757606089,
-      "peak_rss_bytes": 344526848,
-      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0002209693193435669, \"transition_precompute\": 2.8914381098002195, \"walk_generation\": 2.707711678929627, \"embedding_training\": 0.013978593982756138}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
-      "repeat": 7
-    },
-    {
-      "implementation": "fastnode2vec",
-      "dataset": "karate",
-      "workers": 1,
-      "phase_seconds": {
-        "graph_load": 0.0008208137005567551,
-        "embedding_training": 0.5707970075309277
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 1.0944062089547515,
-      "peak_rss_bytes": 251092992,
-      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0008208137005567551, \"embedding_training\": 0.5707970075309277}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0
-      ],
-      "repeat": 1
-    },
-    {
-      "implementation": "fastnode2vec",
-      "dataset": "karate",
-      "workers": 1,
-      "phase_seconds": {
-        "graph_load": 0.0008253166452050209,
-        "embedding_training": 0.5667991461232305
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 1.0967827616259456,
-      "peak_rss_bytes": 251121664,
-      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0008253166452050209, \"embedding_training\": 0.5667991461232305}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0
-      ],
-      "repeat": 2
-    },
-    {
-      "implementation": "fastnode2vec",
-      "dataset": "karate",
-      "workers": 1,
-      "phase_seconds": {
-        "graph_load": 0.0008085314184427261,
-        "embedding_training": 0.5657921805977821
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 1.0950030200183392,
-      "peak_rss_bytes": 251133952,
-      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0008085314184427261, \"embedding_training\": 0.5657921805977821}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0
-      ],
-      "repeat": 3
-    },
-    {
-      "implementation": "fastnode2vec",
-      "dataset": "karate",
-      "workers": 1,
-      "phase_seconds": {
-        "graph_load": 0.0008104266598820686,
-        "embedding_training": 0.5727912383154035
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 1.1067264946177602,
-      "peak_rss_bytes": 251179008,
-      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0008104266598820686, \"embedding_training\": 0.5727912383154035}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0
-      ],
-      "repeat": 4
-    },
-    {
-      "implementation": "fastnode2vec",
-      "dataset": "karate",
-      "workers": 1,
-      "phase_seconds": {
-        "graph_load": 0.0008856272324919701,
-        "embedding_training": 0.5736547466367483
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 1.0969918183982372,
-      "peak_rss_bytes": 250929152,
-      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0008856272324919701, \"embedding_training\": 0.5736547466367483}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0
-      ],
-      "repeat": 5
-    },
-    {
-      "implementation": "fastnode2vec",
-      "dataset": "karate",
-      "workers": 1,
-      "phase_seconds": {
-        "graph_load": 0.0008321898058056831,
-        "embedding_training": 0.5728387385606766
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 1.0926743848249316,
-      "peak_rss_bytes": 251162624,
-      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0008321898058056831, \"embedding_training\": 0.5728387385606766}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0
-      ],
-      "repeat": 6
-    },
-    {
-      "implementation": "fastnode2vec",
-      "dataset": "karate",
-      "workers": 1,
-      "phase_seconds": {
-        "graph_load": 0.0008311308920383453,
-        "embedding_training": 0.5696760145947337
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 1.1020866688340902,
-      "peak_rss_bytes": 251199488,
-      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0008311308920383453, \"embedding_training\": 0.5696760145947337}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0
-      ],
-      "repeat": 7
-    },
-    {
-      "implementation": "fastnode2vec",
-      "dataset": "karate",
-      "workers": 8,
-      "phase_seconds": {
-        "graph_load": 0.0008611595258116722,
-        "embedding_training": 0.568572417832911
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 1.1502165384590626,
-      "peak_rss_bytes": 251322368,
-      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0008611595258116722, \"embedding_training\": 0.568572417832911}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
-      "repeat": 1
-    },
-    {
-      "implementation": "fastnode2vec",
-      "dataset": "karate",
-      "workers": 8,
-      "phase_seconds": {
-        "graph_load": 0.0009304527193307877,
-        "embedding_training": 0.5646987669169903
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 1.1599636655300856,
-      "peak_rss_bytes": 251432960,
-      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0009304527193307877, \"embedding_training\": 0.5646987669169903}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
-      "repeat": 2
-    },
-    {
-      "implementation": "fastnode2vec",
-      "dataset": "karate",
-      "workers": 8,
-      "phase_seconds": {
-        "graph_load": 0.0009050341323018074,
-        "embedding_training": 0.5682977112010121
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 1.151683791540563,
-      "peak_rss_bytes": 251023360,
-      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0009050341323018074, \"embedding_training\": 0.5682977112010121}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
-      "repeat": 3
-    },
-    {
-      "implementation": "fastnode2vec",
-      "dataset": "karate",
-      "workers": 8,
-      "phase_seconds": {
-        "graph_load": 0.0009594559669494629,
-        "embedding_training": 0.5612038988620043
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 1.0902860760688782,
-      "peak_rss_bytes": 251252736,
-      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0009594559669494629, \"embedding_training\": 0.5612038988620043}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
-      "repeat": 4
-    },
-    {
-      "implementation": "fastnode2vec",
-      "dataset": "karate",
-      "workers": 8,
-      "phase_seconds": {
-        "graph_load": 0.0008978880941867828,
-        "embedding_training": 0.557620894163847
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 1.08754114061594,
-      "peak_rss_bytes": 251260928,
-      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0008978880941867828, \"embedding_training\": 0.557620894163847}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
-      "repeat": 5
-    },
-    {
-      "implementation": "fastnode2vec",
-      "dataset": "karate",
-      "workers": 8,
-      "phase_seconds": {
-        "graph_load": 0.0008622286841273308,
-        "embedding_training": 0.5703304531052709
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 1.1482052691280842,
-      "peak_rss_bytes": 251301888,
-      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0008622286841273308, \"embedding_training\": 0.5703304531052709}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
-      "repeat": 6
-    },
-    {
-      "implementation": "fastnode2vec",
-      "dataset": "karate",
-      "workers": 8,
-      "phase_seconds": {
-        "graph_load": 0.000896587036550045,
-        "embedding_training": 0.5719482991844416
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 1.147258554585278,
-      "peak_rss_bytes": 251482112,
-      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.000896587036550045, \"embedding_training\": 0.5719482991844416}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
-      "repeat": 7
+      "repeat": 1,
+      "status": "ok"
     },
     {
       "implementation": "eliorc_node2vec",
-      "dataset": "karate",
+      "dataset": "ca_hepth",
       "workers": 1,
       "phase_seconds": {
-        "graph_load": 0.0004955995827913284,
-        "transition_and_walk_generation": 0.03182510007172823,
-        "embedding_training": 0.019886530935764313
+        "graph_load": 0.035308743827044964,
+        "transition_and_walk_generation": 11.77385581471026,
+        "embedding_training": 37.28122318070382
       },
-      "embedding_rows": 34,
+      "embedding_rows": 9875,
       "embedding_dim": 128,
       "success": true,
-      "wall_clock_seconds": 0.553478728979826,
-      "peak_rss_bytes": 123281408,
-      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0004955995827913284, \"transition_and_walk_generation\": 0.03182510007172823, \"embedding_training\": 0.019886530935764313}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "wall_clock_seconds": 49.639128958806396,
+      "peak_rss_bytes": 623628288,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"ca_hepth\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.035308743827044964, \"transition_and_walk_generation\": 11.77385581471026, \"embedding_training\": 37.28122318070382}, \"embedding_rows\": 9875, \"embedding_dim\": 128, \"success\": true}\n",
       "stderr": "",
       "cpu_affinity": [
         0
       ],
-      "repeat": 1
+      "repeat": 2,
+      "status": "ok"
     },
     {
       "implementation": "eliorc_node2vec",
-      "dataset": "karate",
-      "workers": 1,
+      "dataset": "ca_hepth",
+      "workers": 8,
       "phase_seconds": {
-        "graph_load": 0.0004934966564178467,
-        "transition_and_walk_generation": 0.031242582947015762,
-        "embedding_training": 0.02003132924437523
+        "graph_load": 0.034682055935263634,
+        "transition_and_walk_generation": 6.97758618555963,
+        "embedding_training": 8.874238362535834
       },
-      "embedding_rows": 34,
+      "embedding_rows": 9875,
       "embedding_dim": 128,
       "success": true,
-      "wall_clock_seconds": 0.5555653078481555,
-      "peak_rss_bytes": 122880000,
-      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0004934966564178467, \"transition_and_walk_generation\": 0.031242582947015762, \"embedding_training\": 0.02003132924437523}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "wall_clock_seconds": 16.594504352658987,
+      "peak_rss_bytes": 2366672896,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"ca_hepth\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.034682055935263634, \"transition_and_walk_generation\": 6.97758618555963, \"embedding_training\": 8.874238362535834}, \"embedding_rows\": 9875, \"embedding_dim\": 128, \"success\": true}\n",
       "stderr": "",
       "cpu_affinity": [
-        0
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
       ],
-      "repeat": 2
+      "repeat": 1,
+      "status": "ok"
     },
     {
       "implementation": "eliorc_node2vec",
-      "dataset": "karate",
-      "workers": 1,
+      "dataset": "ca_hepth",
+      "workers": 8,
       "phase_seconds": {
-        "graph_load": 0.0005044899880886078,
-        "transition_and_walk_generation": 0.03188679926097393,
-        "embedding_training": 0.020180756226181984
+        "graph_load": 0.03438465017825365,
+        "transition_and_walk_generation": 6.698216919787228,
+        "embedding_training": 8.576689820736647
       },
-      "embedding_rows": 34,
+      "embedding_rows": 9875,
       "embedding_dim": 128,
       "success": true,
-      "wall_clock_seconds": 0.5512418346479535,
-      "peak_rss_bytes": 123027456,
-      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0005044899880886078, \"transition_and_walk_generation\": 0.03188679926097393, \"embedding_training\": 0.020180756226181984}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "wall_clock_seconds": 16.02671229187399,
+      "peak_rss_bytes": 2359140352,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"ca_hepth\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.03438465017825365, \"transition_and_walk_generation\": 6.698216919787228, \"embedding_training\": 8.576689820736647}, \"embedding_rows\": 9875, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 2,
+      "status": "ok"
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "ca_hepth",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.007976082153618336,
+        "embedding_training": 4.158946597017348
+      },
+      "embedding_rows": 9875,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 4.688865152187645,
+      "peak_rss_bytes": 270966784,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"ca_hepth\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.007976082153618336, \"embedding_training\": 4.158946597017348}, \"embedding_rows\": 9875, \"embedding_dim\": 128, \"success\": true}\n",
       "stderr": "",
       "cpu_affinity": [
         0
       ],
-      "repeat": 3
+      "repeat": 1,
+      "status": "ok"
     },
     {
-      "implementation": "eliorc_node2vec",
-      "dataset": "karate",
+      "implementation": "fastnode2vec",
+      "dataset": "ca_hepth",
       "workers": 1,
       "phase_seconds": {
-        "graph_load": 0.0005166716873645782,
-        "transition_and_walk_generation": 0.0314728207886219,
-        "embedding_training": 0.01991724967956543
+        "graph_load": 0.008010624907910824,
+        "embedding_training": 4.123104825615883
       },
-      "embedding_rows": 34,
+      "embedding_rows": 9875,
       "embedding_dim": 128,
       "success": true,
-      "wall_clock_seconds": 0.5542105855420232,
-      "peak_rss_bytes": 123113472,
-      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0005166716873645782, \"transition_and_walk_generation\": 0.0314728207886219, \"embedding_training\": 0.01991724967956543}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "wall_clock_seconds": 4.688244084827602,
+      "peak_rss_bytes": 270880768,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"ca_hepth\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.008010624907910824, \"embedding_training\": 4.123104825615883}, \"embedding_rows\": 9875, \"embedding_dim\": 128, \"success\": true}\n",
       "stderr": "",
       "cpu_affinity": [
         0
       ],
-      "repeat": 4
+      "repeat": 2,
+      "status": "ok"
     },
     {
-      "implementation": "eliorc_node2vec",
-      "dataset": "karate",
-      "workers": 1,
+      "implementation": "fastnode2vec",
+      "dataset": "ca_hepth",
+      "workers": 8,
       "phase_seconds": {
-        "graph_load": 0.000509120523929596,
-        "transition_and_walk_generation": 0.03157542925328016,
-        "embedding_training": 0.019916349090635777
+        "graph_load": 0.008014297112822533,
+        "embedding_training": 1.416668862104416
       },
-      "embedding_rows": 34,
+      "embedding_rows": 9875,
       "embedding_dim": 128,
       "success": true,
-      "wall_clock_seconds": 0.5592569634318352,
-      "peak_rss_bytes": 123047936,
-      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.000509120523929596, \"transition_and_walk_generation\": 0.03157542925328016, \"embedding_training\": 0.019916349090635777}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "wall_clock_seconds": 2.0221114456653595,
+      "peak_rss_bytes": 279068672,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"ca_hepth\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.008014297112822533, \"embedding_training\": 1.416668862104416}, \"embedding_rows\": 9875, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 1,
+      "status": "ok"
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "ca_hepth",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.007687432691454887,
+        "embedding_training": 1.4034736081957817
+      },
+      "embedding_rows": 9875,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 2.0147420270368457,
+      "peak_rss_bytes": 278876160,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"ca_hepth\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.007687432691454887, \"embedding_training\": 1.4034736081957817}, \"embedding_rows\": 9875, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 2,
+      "status": "ok"
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "ca_hepth",
+      "workers": 1,
+      "phase_seconds": {
+        "input_conversion": 0.019759527407586575,
+        "native_execution": 17.189033401198685,
+        "native_reported": 17.189033401198685
+      },
+      "embedding_rows": 9875,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 17.262404231354594,
+      "peak_rss_bytes": 36249600,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"ca_hepth\", \"workers\": 1, \"phase_seconds\": {\"input_conversion\": 0.019759527407586575, \"native_execution\": 17.189033401198685, \"native_reported\": 17.189033401198685}, \"embedding_rows\": 9875, \"embedding_dim\": 128, \"success\": true}\n",
       "stderr": "",
       "cpu_affinity": [
         0
       ],
-      "repeat": 5
+      "repeat": 1,
+      "status": "ok"
     },
     {
-      "implementation": "eliorc_node2vec",
-      "dataset": "karate",
+      "implementation": "node2vec_c",
+      "dataset": "ca_hepth",
       "workers": 1,
       "phase_seconds": {
-        "graph_load": 0.0005099819973111153,
-        "transition_and_walk_generation": 0.03136460203677416,
-        "embedding_training": 0.019967176020145416
+        "input_conversion": 0.019332563504576683,
+        "native_execution": 17.18360837455839,
+        "native_reported": 17.18360837455839
       },
-      "embedding_rows": 34,
+      "embedding_rows": 9875,
       "embedding_dim": 128,
       "success": true,
-      "wall_clock_seconds": 0.554398906417191,
-      "peak_rss_bytes": 123101184,
-      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0005099819973111153, \"transition_and_walk_generation\": 0.03136460203677416, \"embedding_training\": 0.019967176020145416}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "wall_clock_seconds": 17.273914193734527,
+      "peak_rss_bytes": 36352000,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"ca_hepth\", \"workers\": 1, \"phase_seconds\": {\"input_conversion\": 0.019332563504576683, \"native_execution\": 17.18360837455839, \"native_reported\": 17.18360837455839}, \"embedding_rows\": 9875, \"embedding_dim\": 128, \"success\": true}\n",
       "stderr": "",
       "cpu_affinity": [
         0
       ],
-      "repeat": 6
+      "repeat": 2,
+      "status": "ok"
     },
     {
-      "implementation": "eliorc_node2vec",
-      "dataset": "karate",
-      "workers": 1,
-      "phase_seconds": {
-        "graph_load": 0.0005004573613405228,
-        "transition_and_walk_generation": 0.031280734576284885,
-        "embedding_training": 0.019704789854586124
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 0.5544485934078693,
-      "peak_rss_bytes": 123039744,
-      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0005004573613405228, \"transition_and_walk_generation\": 0.031280734576284885, \"embedding_training\": 0.019704789854586124}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0
-      ],
-      "repeat": 7
-    },
-    {
-      "implementation": "eliorc_node2vec",
-      "dataset": "karate",
+      "implementation": "node2vec_c",
+      "dataset": "ca_hepth",
       "workers": 8,
       "phase_seconds": {
-        "graph_load": 0.00048728473484516144,
-        "transition_and_walk_generation": 0.9710453925654292,
-        "embedding_training": 0.015052090398967266
+        "input_conversion": 0.019031903706490993,
+        "native_execution": 20.844866639003158,
+        "native_reported": 20.844866639003158
       },
-      "embedding_rows": 34,
+      "embedding_rows": 9875,
       "embedding_dim": 128,
       "success": true,
-      "wall_clock_seconds": 1.7059632800519466,
-      "peak_rss_bytes": 1156116480,
-      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.00048728473484516144, \"transition_and_walk_generation\": 0.9710453925654292, \"embedding_training\": 0.015052090398967266}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "wall_clock_seconds": 20.94665403943509,
+      "peak_rss_bytes": 37482496,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"ca_hepth\", \"workers\": 8, \"phase_seconds\": {\"input_conversion\": 0.019031903706490993, \"native_execution\": 20.844866639003158, \"native_reported\": 20.844866639003158}, \"embedding_rows\": 9875, \"embedding_dim\": 128, \"success\": true}\n",
       "stderr": "",
       "cpu_affinity": [
         0,
@@ -870,23 +281,24 @@
         6,
         7
       ],
-      "repeat": 1
+      "repeat": 1,
+      "status": "ok"
     },
     {
-      "implementation": "eliorc_node2vec",
-      "dataset": "karate",
+      "implementation": "node2vec_c",
+      "dataset": "ca_hepth",
       "workers": 8,
       "phase_seconds": {
-        "graph_load": 0.0004919720813632011,
-        "transition_and_walk_generation": 0.9525367151945829,
-        "embedding_training": 0.018804892897605896
+        "input_conversion": 0.019711934961378574,
+        "native_execution": 20.72803002782166,
+        "native_reported": 20.72803002782166
       },
-      "embedding_rows": 34,
+      "embedding_rows": 9875,
       "embedding_dim": 128,
       "success": true,
-      "wall_clock_seconds": 1.6548205856233835,
-      "peak_rss_bytes": 1156313088,
-      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0004919720813632011, \"transition_and_walk_generation\": 0.9525367151945829, \"embedding_training\": 0.018804892897605896}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "wall_clock_seconds": 20.806018934585154,
+      "peak_rss_bytes": 37576704,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"ca_hepth\", \"workers\": 8, \"phase_seconds\": {\"input_conversion\": 0.019711934961378574, \"native_execution\": 20.72803002782166, \"native_reported\": 20.72803002782166}, \"embedding_rows\": 9875, \"embedding_dim\": 128, \"success\": true}\n",
       "stderr": "",
       "cpu_affinity": [
         0,
@@ -898,490 +310,8 @@
         6,
         7
       ],
-      "repeat": 2
-    },
-    {
-      "implementation": "eliorc_node2vec",
-      "dataset": "karate",
-      "workers": 8,
-      "phase_seconds": {
-        "graph_load": 0.00046784617006778717,
-        "transition_and_walk_generation": 0.9679188383743167,
-        "embedding_training": 0.01731716562062502
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 1.6404639091342688,
-      "peak_rss_bytes": 1157005312,
-      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.00046784617006778717, \"transition_and_walk_generation\": 0.9679188383743167, \"embedding_training\": 0.01731716562062502}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
-      "repeat": 3
-    },
-    {
-      "implementation": "eliorc_node2vec",
-      "dataset": "karate",
-      "workers": 8,
-      "phase_seconds": {
-        "graph_load": 0.0005052722990512848,
-        "transition_and_walk_generation": 0.9729450345039368,
-        "embedding_training": 0.013855653814971447
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 1.6510434849187732,
-      "peak_rss_bytes": 1156182016,
-      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0005052722990512848, \"transition_and_walk_generation\": 0.9729450345039368, \"embedding_training\": 0.013855653814971447}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
-      "repeat": 4
-    },
-    {
-      "implementation": "eliorc_node2vec",
-      "dataset": "karate",
-      "workers": 8,
-      "phase_seconds": {
-        "graph_load": 0.00046839378774166107,
-        "transition_and_walk_generation": 1.011041552759707,
-        "embedding_training": 0.01877937000244856
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 1.6964238844811916,
-      "peak_rss_bytes": 1156448256,
-      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.00046839378774166107, \"transition_and_walk_generation\": 1.011041552759707, \"embedding_training\": 0.01877937000244856}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
-      "repeat": 5
-    },
-    {
-      "implementation": "eliorc_node2vec",
-      "dataset": "karate",
-      "workers": 8,
-      "phase_seconds": {
-        "graph_load": 0.0005153892561793327,
-        "transition_and_walk_generation": 0.9890284454450011,
-        "embedding_training": 0.013283878564834595
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 1.6993253650143743,
-      "peak_rss_bytes": 1156726784,
-      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0005153892561793327, \"transition_and_walk_generation\": 0.9890284454450011, \"embedding_training\": 0.013283878564834595}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
-      "repeat": 6
-    },
-    {
-      "implementation": "eliorc_node2vec",
-      "dataset": "karate",
-      "workers": 8,
-      "phase_seconds": {
-        "graph_load": 0.000517052598297596,
-        "transition_and_walk_generation": 0.9364723656326532,
-        "embedding_training": 0.01550595834851265
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 1.6589752500876784,
-      "peak_rss_bytes": 1156829184,
-      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.000517052598297596, \"transition_and_walk_generation\": 0.9364723656326532, \"embedding_training\": 0.01550595834851265}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
-      "repeat": 7
-    },
-    {
-      "implementation": "node2vec_c",
-      "dataset": "karate",
-      "workers": 1,
-      "phase_seconds": {
-        "input_conversion": 0.00010181032121181488,
-        "native_execution": 0.011222301982343197,
-        "native_reported": 0.011222301982343197
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 0.06563832890242338,
-      "peak_rss_bytes": 7737344,
-      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"input_conversion\": 0.00010181032121181488, \"native_execution\": 0.011222301982343197, \"native_reported\": 0.011222301982343197}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0
-      ],
-      "repeat": 1
-    },
-    {
-      "implementation": "node2vec_c",
-      "dataset": "karate",
-      "workers": 1,
-      "phase_seconds": {
-        "input_conversion": 9.876489639282227e-05,
-        "native_execution": 0.009600301273167133,
-        "native_reported": 0.009600301273167133
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 0.06922836974263191,
-      "peak_rss_bytes": 7770112,
-      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"input_conversion\": 9.876489639282227e-05, \"native_execution\": 0.009600301273167133, \"native_reported\": 0.009600301273167133}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0
-      ],
-      "repeat": 2
-    },
-    {
-      "implementation": "node2vec_c",
-      "dataset": "karate",
-      "workers": 1,
-      "phase_seconds": {
-        "input_conversion": 9.724032133817673e-05,
-        "native_execution": 0.009721859358251095,
-        "native_reported": 0.009721859358251095
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 0.07073035277426243,
-      "peak_rss_bytes": 7761920,
-      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"input_conversion\": 9.724032133817673e-05, \"native_execution\": 0.009721859358251095, \"native_reported\": 0.009721859358251095}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0
-      ],
-      "repeat": 3
-    },
-    {
-      "implementation": "node2vec_c",
-      "dataset": "karate",
-      "workers": 1,
-      "phase_seconds": {
-        "input_conversion": 0.00010272953659296036,
-        "native_execution": 0.00973973236978054,
-        "native_reported": 0.00973973236978054
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 0.0731061426922679,
-      "peak_rss_bytes": 7770112,
-      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"input_conversion\": 0.00010272953659296036, \"native_execution\": 0.00973973236978054, \"native_reported\": 0.00973973236978054}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0
-      ],
-      "repeat": 4
-    },
-    {
-      "implementation": "node2vec_c",
-      "dataset": "karate",
-      "workers": 1,
-      "phase_seconds": {
-        "input_conversion": 0.00013152044266462326,
-        "native_execution": 0.009601276367902756,
-        "native_reported": 0.009601276367902756
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 0.07291777152568102,
-      "peak_rss_bytes": 7720960,
-      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"input_conversion\": 0.00013152044266462326, \"native_execution\": 0.009601276367902756, \"native_reported\": 0.009601276367902756}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0
-      ],
-      "repeat": 5
-    },
-    {
-      "implementation": "node2vec_c",
-      "dataset": "karate",
-      "workers": 1,
-      "phase_seconds": {
-        "input_conversion": 0.00010106340050697327,
-        "native_execution": 0.009688546881079674,
-        "native_reported": 0.009688546881079674
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 0.0732988566160202,
-      "peak_rss_bytes": 7749632,
-      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"input_conversion\": 0.00010106340050697327, \"native_execution\": 0.009688546881079674, \"native_reported\": 0.009688546881079674}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0
-      ],
-      "repeat": 6
-    },
-    {
-      "implementation": "node2vec_c",
-      "dataset": "karate",
-      "workers": 1,
-      "phase_seconds": {
-        "input_conversion": 9.889528155326843e-05,
-        "native_execution": 0.009679868817329407,
-        "native_reported": 0.009679868817329407
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 0.0729521568864584,
-      "peak_rss_bytes": 7716864,
-      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"input_conversion\": 9.889528155326843e-05, \"native_execution\": 0.009679868817329407, \"native_reported\": 0.009679868817329407}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0
-      ],
-      "repeat": 7
-    },
-    {
-      "implementation": "node2vec_c",
-      "dataset": "karate",
-      "workers": 8,
-      "phase_seconds": {
-        "input_conversion": 9.911693632602692e-05,
-        "native_execution": 0.022369164042174816,
-        "native_reported": 0.022369164042174816
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 0.06454913411289454,
-      "peak_rss_bytes": 7741440,
-      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"input_conversion\": 9.911693632602692e-05, \"native_execution\": 0.022369164042174816, \"native_reported\": 0.022369164042174816}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
-      "repeat": 1
-    },
-    {
-      "implementation": "node2vec_c",
-      "dataset": "karate",
-      "workers": 8,
-      "phase_seconds": {
-        "input_conversion": 9.6186064183712e-05,
-        "native_execution": 0.022096894681453705,
-        "native_reported": 0.022096894681453705
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 0.059384701773524284,
-      "peak_rss_bytes": 7827456,
-      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"input_conversion\": 9.6186064183712e-05, \"native_execution\": 0.022096894681453705, \"native_reported\": 0.022096894681453705}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
-      "repeat": 2
-    },
-    {
-      "implementation": "node2vec_c",
-      "dataset": "karate",
-      "workers": 8,
-      "phase_seconds": {
-        "input_conversion": 9.783636778593063e-05,
-        "native_execution": 0.022257497534155846,
-        "native_reported": 0.022257497534155846
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 0.059683648869395256,
-      "peak_rss_bytes": 7716864,
-      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"input_conversion\": 9.783636778593063e-05, \"native_execution\": 0.022257497534155846, \"native_reported\": 0.022257497534155846}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
-      "repeat": 3
-    },
-    {
-      "implementation": "node2vec_c",
-      "dataset": "karate",
-      "workers": 8,
-      "phase_seconds": {
-        "input_conversion": 9.371433407068253e-05,
-        "native_execution": 0.02171765547245741,
-        "native_reported": 0.02171765547245741
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 0.05990878865122795,
-      "peak_rss_bytes": 7794688,
-      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"input_conversion\": 9.371433407068253e-05, \"native_execution\": 0.02171765547245741, \"native_reported\": 0.02171765547245741}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
-      "repeat": 4
-    },
-    {
-      "implementation": "node2vec_c",
-      "dataset": "karate",
-      "workers": 8,
-      "phase_seconds": {
-        "input_conversion": 9.642262011766434e-05,
-        "native_execution": 0.022298933006823063,
-        "native_reported": 0.022298933006823063
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 0.05943319667130709,
-      "peak_rss_bytes": 7835648,
-      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"input_conversion\": 9.642262011766434e-05, \"native_execution\": 0.022298933006823063, \"native_reported\": 0.022298933006823063}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
-      "repeat": 5
-    },
-    {
-      "implementation": "node2vec_c",
-      "dataset": "karate",
-      "workers": 8,
-      "phase_seconds": {
-        "input_conversion": 9.647291153669357e-05,
-        "native_execution": 0.02195687498897314,
-        "native_reported": 0.02195687498897314
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 0.05903353448957205,
-      "peak_rss_bytes": 7782400,
-      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"input_conversion\": 9.647291153669357e-05, \"native_execution\": 0.02195687498897314, \"native_reported\": 0.02195687498897314}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
-      "repeat": 6
-    },
-    {
-      "implementation": "node2vec_c",
-      "dataset": "karate",
-      "workers": 8,
-      "phase_seconds": {
-        "input_conversion": 9.595789015293121e-05,
-        "native_execution": 0.02471066080033779,
-        "native_reported": 0.02471066080033779
-      },
-      "embedding_rows": 34,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 0.05862244311720133,
-      "peak_rss_bytes": 7823360,
-      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"input_conversion\": 9.595789015293121e-05, \"native_execution\": 0.02471066080033779, \"native_reported\": 0.02471066080033779}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
-      "repeat": 7
+      "repeat": 2,
+      "status": "ok"
     },
     {
       "implementation": "pecanpy",
@@ -1403,7 +333,8 @@
       "cpu_affinity": [
         0
       ],
-      "repeat": 1
+      "repeat": 1,
+      "status": "ok"
     },
     {
       "implementation": "pecanpy",
@@ -1425,7 +356,8 @@
       "cpu_affinity": [
         0
       ],
-      "repeat": 2
+      "repeat": 2,
+      "status": "ok"
     },
     {
       "implementation": "pecanpy",
@@ -1454,7 +386,8 @@
         6,
         7
       ],
-      "repeat": 1
+      "repeat": 1,
+      "status": "ok"
     },
     {
       "implementation": "pecanpy",
@@ -1483,257 +416,178 @@
         6,
         7
       ],
-      "repeat": 2
-    },
-    {
-      "implementation": "fastnode2vec",
-      "dataset": "ca_hepth",
-      "workers": 1,
-      "phase_seconds": {
-        "graph_load": 0.007976082153618336,
-        "embedding_training": 4.158946597017348
-      },
-      "embedding_rows": 9875,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 4.688865152187645,
-      "peak_rss_bytes": 270966784,
-      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"ca_hepth\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.007976082153618336, \"embedding_training\": 4.158946597017348}, \"embedding_rows\": 9875, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0
-      ],
-      "repeat": 1
-    },
-    {
-      "implementation": "fastnode2vec",
-      "dataset": "ca_hepth",
-      "workers": 1,
-      "phase_seconds": {
-        "graph_load": 0.008010624907910824,
-        "embedding_training": 4.123104825615883
-      },
-      "embedding_rows": 9875,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 4.688244084827602,
-      "peak_rss_bytes": 270880768,
-      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"ca_hepth\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.008010624907910824, \"embedding_training\": 4.123104825615883}, \"embedding_rows\": 9875, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0
-      ],
-      "repeat": 2
-    },
-    {
-      "implementation": "fastnode2vec",
-      "dataset": "ca_hepth",
-      "workers": 8,
-      "phase_seconds": {
-        "graph_load": 0.008014297112822533,
-        "embedding_training": 1.416668862104416
-      },
-      "embedding_rows": 9875,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 2.0221114456653595,
-      "peak_rss_bytes": 279068672,
-      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"ca_hepth\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.008014297112822533, \"embedding_training\": 1.416668862104416}, \"embedding_rows\": 9875, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
-      "repeat": 1
-    },
-    {
-      "implementation": "fastnode2vec",
-      "dataset": "ca_hepth",
-      "workers": 8,
-      "phase_seconds": {
-        "graph_load": 0.007687432691454887,
-        "embedding_training": 1.4034736081957817
-      },
-      "embedding_rows": 9875,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 2.0147420270368457,
-      "peak_rss_bytes": 278876160,
-      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"ca_hepth\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.007687432691454887, \"embedding_training\": 1.4034736081957817}, \"embedding_rows\": 9875, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
-      "repeat": 2
+      "repeat": 2,
+      "status": "ok"
     },
     {
       "implementation": "eliorc_node2vec",
-      "dataset": "ca_hepth",
+      "dataset": "karate",
       "workers": 1,
       "phase_seconds": {
-        "graph_load": 0.035186924040317535,
-        "transition_and_walk_generation": 11.772579407319427,
-        "embedding_training": 37.364276176318526
+        "graph_load": 0.0004955995827913284,
+        "transition_and_walk_generation": 0.03182510007172823,
+        "embedding_training": 0.019886530935764313
       },
-      "embedding_rows": 9875,
+      "embedding_rows": 34,
       "embedding_dim": 128,
       "success": true,
-      "wall_clock_seconds": 49.695108599960804,
-      "peak_rss_bytes": 623620096,
-      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"ca_hepth\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.035186924040317535, \"transition_and_walk_generation\": 11.772579407319427, \"embedding_training\": 37.364276176318526}, \"embedding_rows\": 9875, \"embedding_dim\": 128, \"success\": true}\n",
+      "wall_clock_seconds": 0.553478728979826,
+      "peak_rss_bytes": 123281408,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0004955995827913284, \"transition_and_walk_generation\": 0.03182510007172823, \"embedding_training\": 0.019886530935764313}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
       "stderr": "",
       "cpu_affinity": [
         0
       ],
-      "repeat": 1
+      "repeat": 1,
+      "status": "ok"
     },
     {
       "implementation": "eliorc_node2vec",
-      "dataset": "ca_hepth",
+      "dataset": "karate",
       "workers": 1,
       "phase_seconds": {
-        "graph_load": 0.035308743827044964,
-        "transition_and_walk_generation": 11.77385581471026,
-        "embedding_training": 37.28122318070382
+        "graph_load": 0.0004934966564178467,
+        "transition_and_walk_generation": 0.031242582947015762,
+        "embedding_training": 0.02003132924437523
       },
-      "embedding_rows": 9875,
+      "embedding_rows": 34,
       "embedding_dim": 128,
       "success": true,
-      "wall_clock_seconds": 49.639128958806396,
-      "peak_rss_bytes": 623628288,
-      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"ca_hepth\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.035308743827044964, \"transition_and_walk_generation\": 11.77385581471026, \"embedding_training\": 37.28122318070382}, \"embedding_rows\": 9875, \"embedding_dim\": 128, \"success\": true}\n",
+      "wall_clock_seconds": 0.5555653078481555,
+      "peak_rss_bytes": 122880000,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0004934966564178467, \"transition_and_walk_generation\": 0.031242582947015762, \"embedding_training\": 0.02003132924437523}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
       "stderr": "",
       "cpu_affinity": [
         0
       ],
-      "repeat": 2
+      "repeat": 2,
+      "status": "ok"
     },
     {
       "implementation": "eliorc_node2vec",
-      "dataset": "ca_hepth",
-      "workers": 8,
+      "dataset": "karate",
+      "workers": 1,
       "phase_seconds": {
-        "graph_load": 0.034682055935263634,
-        "transition_and_walk_generation": 6.97758618555963,
-        "embedding_training": 8.874238362535834
+        "graph_load": 0.0005044899880886078,
+        "transition_and_walk_generation": 0.03188679926097393,
+        "embedding_training": 0.020180756226181984
       },
-      "embedding_rows": 9875,
+      "embedding_rows": 34,
       "embedding_dim": 128,
       "success": true,
-      "wall_clock_seconds": 16.594504352658987,
-      "peak_rss_bytes": 2366672896,
-      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"ca_hepth\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.034682055935263634, \"transition_and_walk_generation\": 6.97758618555963, \"embedding_training\": 8.874238362535834}, \"embedding_rows\": 9875, \"embedding_dim\": 128, \"success\": true}\n",
+      "wall_clock_seconds": 0.5512418346479535,
+      "peak_rss_bytes": 123027456,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0005044899880886078, \"transition_and_walk_generation\": 0.03188679926097393, \"embedding_training\": 0.020180756226181984}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
       "stderr": "",
       "cpu_affinity": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
+        0
       ],
-      "repeat": 1
+      "repeat": 3,
+      "status": "ok"
     },
     {
       "implementation": "eliorc_node2vec",
-      "dataset": "ca_hepth",
-      "workers": 8,
-      "phase_seconds": {
-        "graph_load": 0.03438465017825365,
-        "transition_and_walk_generation": 6.698216919787228,
-        "embedding_training": 8.576689820736647
-      },
-      "embedding_rows": 9875,
-      "embedding_dim": 128,
-      "success": true,
-      "wall_clock_seconds": 16.02671229187399,
-      "peak_rss_bytes": 2359140352,
-      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"ca_hepth\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.03438465017825365, \"transition_and_walk_generation\": 6.698216919787228, \"embedding_training\": 8.576689820736647}, \"embedding_rows\": 9875, \"embedding_dim\": 128, \"success\": true}\n",
-      "stderr": "",
-      "cpu_affinity": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
-      "repeat": 2
-    },
-    {
-      "implementation": "node2vec_c",
-      "dataset": "ca_hepth",
+      "dataset": "karate",
       "workers": 1,
       "phase_seconds": {
-        "input_conversion": 0.019759527407586575,
-        "native_execution": 17.189033401198685,
-        "native_reported": 17.189033401198685
+        "graph_load": 0.0005166716873645782,
+        "transition_and_walk_generation": 0.0314728207886219,
+        "embedding_training": 0.01991724967956543
       },
-      "embedding_rows": 9875,
+      "embedding_rows": 34,
       "embedding_dim": 128,
       "success": true,
-      "wall_clock_seconds": 17.262404231354594,
-      "peak_rss_bytes": 36249600,
-      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"ca_hepth\", \"workers\": 1, \"phase_seconds\": {\"input_conversion\": 0.019759527407586575, \"native_execution\": 17.189033401198685, \"native_reported\": 17.189033401198685}, \"embedding_rows\": 9875, \"embedding_dim\": 128, \"success\": true}\n",
+      "wall_clock_seconds": 0.5542105855420232,
+      "peak_rss_bytes": 123113472,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0005166716873645782, \"transition_and_walk_generation\": 0.0314728207886219, \"embedding_training\": 0.01991724967956543}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
       "stderr": "",
       "cpu_affinity": [
         0
       ],
-      "repeat": 1
+      "repeat": 4,
+      "status": "ok"
     },
     {
-      "implementation": "node2vec_c",
-      "dataset": "ca_hepth",
+      "implementation": "eliorc_node2vec",
+      "dataset": "karate",
       "workers": 1,
       "phase_seconds": {
-        "input_conversion": 0.019332563504576683,
-        "native_execution": 17.18360837455839,
-        "native_reported": 17.18360837455839
+        "graph_load": 0.000509120523929596,
+        "transition_and_walk_generation": 0.03157542925328016,
+        "embedding_training": 0.019916349090635777
       },
-      "embedding_rows": 9875,
+      "embedding_rows": 34,
       "embedding_dim": 128,
       "success": true,
-      "wall_clock_seconds": 17.273914193734527,
-      "peak_rss_bytes": 36352000,
-      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"ca_hepth\", \"workers\": 1, \"phase_seconds\": {\"input_conversion\": 0.019332563504576683, \"native_execution\": 17.18360837455839, \"native_reported\": 17.18360837455839}, \"embedding_rows\": 9875, \"embedding_dim\": 128, \"success\": true}\n",
+      "wall_clock_seconds": 0.5592569634318352,
+      "peak_rss_bytes": 123047936,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.000509120523929596, \"transition_and_walk_generation\": 0.03157542925328016, \"embedding_training\": 0.019916349090635777}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
       "stderr": "",
       "cpu_affinity": [
         0
       ],
-      "repeat": 2
+      "repeat": 5,
+      "status": "ok"
     },
     {
-      "implementation": "node2vec_c",
-      "dataset": "ca_hepth",
-      "workers": 8,
+      "implementation": "eliorc_node2vec",
+      "dataset": "karate",
+      "workers": 1,
       "phase_seconds": {
-        "input_conversion": 0.019031903706490993,
-        "native_execution": 20.844866639003158,
-        "native_reported": 20.844866639003158
+        "graph_load": 0.0005099819973111153,
+        "transition_and_walk_generation": 0.03136460203677416,
+        "embedding_training": 0.019967176020145416
       },
-      "embedding_rows": 9875,
+      "embedding_rows": 34,
       "embedding_dim": 128,
       "success": true,
-      "wall_clock_seconds": 20.94665403943509,
-      "peak_rss_bytes": 37482496,
-      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"ca_hepth\", \"workers\": 8, \"phase_seconds\": {\"input_conversion\": 0.019031903706490993, \"native_execution\": 20.844866639003158, \"native_reported\": 20.844866639003158}, \"embedding_rows\": 9875, \"embedding_dim\": 128, \"success\": true}\n",
+      "wall_clock_seconds": 0.554398906417191,
+      "peak_rss_bytes": 123101184,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0005099819973111153, \"transition_and_walk_generation\": 0.03136460203677416, \"embedding_training\": 0.019967176020145416}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 6,
+      "status": "ok"
+    },
+    {
+      "implementation": "eliorc_node2vec",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.0005004573613405228,
+        "transition_and_walk_generation": 0.031280734576284885,
+        "embedding_training": 0.019704789854586124
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 0.5544485934078693,
+      "peak_rss_bytes": 123039744,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0005004573613405228, \"transition_and_walk_generation\": 0.031280734576284885, \"embedding_training\": 0.019704789854586124}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 7,
+      "status": "ok"
+    },
+    {
+      "implementation": "eliorc_node2vec",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.00048728473484516144,
+        "transition_and_walk_generation": 0.9710453925654292,
+        "embedding_training": 0.015052090398967266
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 1.7059632800519466,
+      "peak_rss_bytes": 1156116480,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.00048728473484516144, \"transition_and_walk_generation\": 0.9710453925654292, \"embedding_training\": 0.015052090398967266}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
       "stderr": "",
       "cpu_affinity": [
         0,
@@ -1745,23 +599,24 @@
         6,
         7
       ],
-      "repeat": 1
+      "repeat": 1,
+      "status": "ok"
     },
     {
-      "implementation": "node2vec_c",
-      "dataset": "ca_hepth",
+      "implementation": "eliorc_node2vec",
+      "dataset": "karate",
       "workers": 8,
       "phase_seconds": {
-        "input_conversion": 0.019711934961378574,
-        "native_execution": 20.72803002782166,
-        "native_reported": 20.72803002782166
+        "graph_load": 0.0004919720813632011,
+        "transition_and_walk_generation": 0.9525367151945829,
+        "embedding_training": 0.018804892897605896
       },
-      "embedding_rows": 9875,
+      "embedding_rows": 34,
       "embedding_dim": 128,
       "success": true,
-      "wall_clock_seconds": 20.806018934585154,
-      "peak_rss_bytes": 37576704,
-      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"ca_hepth\", \"workers\": 8, \"phase_seconds\": {\"input_conversion\": 0.019711934961378574, \"native_execution\": 20.72803002782166, \"native_reported\": 20.72803002782166}, \"embedding_rows\": 9875, \"embedding_dim\": 128, \"success\": true}\n",
+      "wall_clock_seconds": 1.6548205856233835,
+      "peak_rss_bytes": 1156313088,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0004919720813632011, \"transition_and_walk_generation\": 0.9525367151945829, \"embedding_training\": 0.018804892897605896}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
       "stderr": "",
       "cpu_affinity": [
         0,
@@ -1773,7 +628,1267 @@
         6,
         7
       ],
-      "repeat": 2
+      "repeat": 2,
+      "status": "ok"
+    },
+    {
+      "implementation": "eliorc_node2vec",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.00046784617006778717,
+        "transition_and_walk_generation": 0.9679188383743167,
+        "embedding_training": 0.01731716562062502
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 1.6404639091342688,
+      "peak_rss_bytes": 1157005312,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.00046784617006778717, \"transition_and_walk_generation\": 0.9679188383743167, \"embedding_training\": 0.01731716562062502}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 3,
+      "status": "ok"
+    },
+    {
+      "implementation": "eliorc_node2vec",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.0005052722990512848,
+        "transition_and_walk_generation": 0.9729450345039368,
+        "embedding_training": 0.013855653814971447
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 1.6510434849187732,
+      "peak_rss_bytes": 1156182016,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0005052722990512848, \"transition_and_walk_generation\": 0.9729450345039368, \"embedding_training\": 0.013855653814971447}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 4,
+      "status": "ok"
+    },
+    {
+      "implementation": "eliorc_node2vec",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.00046839378774166107,
+        "transition_and_walk_generation": 1.011041552759707,
+        "embedding_training": 0.01877937000244856
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 1.6964238844811916,
+      "peak_rss_bytes": 1156448256,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.00046839378774166107, \"transition_and_walk_generation\": 1.011041552759707, \"embedding_training\": 0.01877937000244856}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 5,
+      "status": "ok"
+    },
+    {
+      "implementation": "eliorc_node2vec",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.0005153892561793327,
+        "transition_and_walk_generation": 0.9890284454450011,
+        "embedding_training": 0.013283878564834595
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 1.6993253650143743,
+      "peak_rss_bytes": 1156726784,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0005153892561793327, \"transition_and_walk_generation\": 0.9890284454450011, \"embedding_training\": 0.013283878564834595}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 6,
+      "status": "ok"
+    },
+    {
+      "implementation": "eliorc_node2vec",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.000517052598297596,
+        "transition_and_walk_generation": 0.9364723656326532,
+        "embedding_training": 0.01550595834851265
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 1.6589752500876784,
+      "peak_rss_bytes": 1156829184,
+      "stdout": "{\"implementation\": \"eliorc_node2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.000517052598297596, \"transition_and_walk_generation\": 0.9364723656326532, \"embedding_training\": 0.01550595834851265}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 7,
+      "status": "ok"
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.0008208137005567551,
+        "embedding_training": 0.5707970075309277
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 1.0944062089547515,
+      "peak_rss_bytes": 251092992,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0008208137005567551, \"embedding_training\": 0.5707970075309277}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 1,
+      "status": "ok"
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.0008253166452050209,
+        "embedding_training": 0.5667991461232305
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 1.0967827616259456,
+      "peak_rss_bytes": 251121664,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0008253166452050209, \"embedding_training\": 0.5667991461232305}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 2,
+      "status": "ok"
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.0008085314184427261,
+        "embedding_training": 0.5657921805977821
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 1.0950030200183392,
+      "peak_rss_bytes": 251133952,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0008085314184427261, \"embedding_training\": 0.5657921805977821}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 3,
+      "status": "ok"
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.0008104266598820686,
+        "embedding_training": 0.5727912383154035
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 1.1067264946177602,
+      "peak_rss_bytes": 251179008,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0008104266598820686, \"embedding_training\": 0.5727912383154035}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 4,
+      "status": "ok"
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.0008856272324919701,
+        "embedding_training": 0.5736547466367483
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 1.0969918183982372,
+      "peak_rss_bytes": 250929152,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0008856272324919701, \"embedding_training\": 0.5736547466367483}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 5,
+      "status": "ok"
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.0008321898058056831,
+        "embedding_training": 0.5728387385606766
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 1.0926743848249316,
+      "peak_rss_bytes": 251162624,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0008321898058056831, \"embedding_training\": 0.5728387385606766}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 6,
+      "status": "ok"
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.0008311308920383453,
+        "embedding_training": 0.5696760145947337
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 1.1020866688340902,
+      "peak_rss_bytes": 251199488,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0008311308920383453, \"embedding_training\": 0.5696760145947337}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 7,
+      "status": "ok"
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.0008611595258116722,
+        "embedding_training": 0.568572417832911
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 1.1502165384590626,
+      "peak_rss_bytes": 251322368,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0008611595258116722, \"embedding_training\": 0.568572417832911}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 1,
+      "status": "ok"
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.0009304527193307877,
+        "embedding_training": 0.5646987669169903
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 1.1599636655300856,
+      "peak_rss_bytes": 251432960,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0009304527193307877, \"embedding_training\": 0.5646987669169903}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 2,
+      "status": "ok"
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.0009050341323018074,
+        "embedding_training": 0.5682977112010121
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 1.151683791540563,
+      "peak_rss_bytes": 251023360,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0009050341323018074, \"embedding_training\": 0.5682977112010121}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 3,
+      "status": "ok"
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.0009594559669494629,
+        "embedding_training": 0.5612038988620043
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 1.0902860760688782,
+      "peak_rss_bytes": 251252736,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0009594559669494629, \"embedding_training\": 0.5612038988620043}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 4,
+      "status": "ok"
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.0008978880941867828,
+        "embedding_training": 0.557620894163847
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 1.08754114061594,
+      "peak_rss_bytes": 251260928,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0008978880941867828, \"embedding_training\": 0.557620894163847}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 5,
+      "status": "ok"
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.0008622286841273308,
+        "embedding_training": 0.5703304531052709
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 1.1482052691280842,
+      "peak_rss_bytes": 251301888,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0008622286841273308, \"embedding_training\": 0.5703304531052709}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 6,
+      "status": "ok"
+    },
+    {
+      "implementation": "fastnode2vec",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.000896587036550045,
+        "embedding_training": 0.5719482991844416
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 1.147258554585278,
+      "peak_rss_bytes": 251482112,
+      "stdout": "{\"implementation\": \"fastnode2vec\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.000896587036550045, \"embedding_training\": 0.5719482991844416}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 7,
+      "status": "ok"
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "input_conversion": 0.00010181032121181488,
+        "native_execution": 0.011222301982343197,
+        "native_reported": 0.011222301982343197
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 0.06563832890242338,
+      "peak_rss_bytes": 7737344,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"input_conversion\": 0.00010181032121181488, \"native_execution\": 0.011222301982343197, \"native_reported\": 0.011222301982343197}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 1,
+      "status": "ok"
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "input_conversion": 9.876489639282227e-05,
+        "native_execution": 0.009600301273167133,
+        "native_reported": 0.009600301273167133
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 0.06922836974263191,
+      "peak_rss_bytes": 7770112,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"input_conversion\": 9.876489639282227e-05, \"native_execution\": 0.009600301273167133, \"native_reported\": 0.009600301273167133}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 2,
+      "status": "ok"
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "input_conversion": 9.724032133817673e-05,
+        "native_execution": 0.009721859358251095,
+        "native_reported": 0.009721859358251095
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 0.07073035277426243,
+      "peak_rss_bytes": 7761920,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"input_conversion\": 9.724032133817673e-05, \"native_execution\": 0.009721859358251095, \"native_reported\": 0.009721859358251095}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 3,
+      "status": "ok"
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "input_conversion": 0.00010272953659296036,
+        "native_execution": 0.00973973236978054,
+        "native_reported": 0.00973973236978054
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 0.0731061426922679,
+      "peak_rss_bytes": 7770112,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"input_conversion\": 0.00010272953659296036, \"native_execution\": 0.00973973236978054, \"native_reported\": 0.00973973236978054}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 4,
+      "status": "ok"
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "input_conversion": 0.00013152044266462326,
+        "native_execution": 0.009601276367902756,
+        "native_reported": 0.009601276367902756
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 0.07291777152568102,
+      "peak_rss_bytes": 7720960,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"input_conversion\": 0.00013152044266462326, \"native_execution\": 0.009601276367902756, \"native_reported\": 0.009601276367902756}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 5,
+      "status": "ok"
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "input_conversion": 0.00010106340050697327,
+        "native_execution": 0.009688546881079674,
+        "native_reported": 0.009688546881079674
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 0.0732988566160202,
+      "peak_rss_bytes": 7749632,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"input_conversion\": 0.00010106340050697327, \"native_execution\": 0.009688546881079674, \"native_reported\": 0.009688546881079674}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 6,
+      "status": "ok"
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "input_conversion": 9.889528155326843e-05,
+        "native_execution": 0.009679868817329407,
+        "native_reported": 0.009679868817329407
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 0.0729521568864584,
+      "peak_rss_bytes": 7716864,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"input_conversion\": 9.889528155326843e-05, \"native_execution\": 0.009679868817329407, \"native_reported\": 0.009679868817329407}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 7,
+      "status": "ok"
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "input_conversion": 9.911693632602692e-05,
+        "native_execution": 0.022369164042174816,
+        "native_reported": 0.022369164042174816
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 0.06454913411289454,
+      "peak_rss_bytes": 7741440,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"input_conversion\": 9.911693632602692e-05, \"native_execution\": 0.022369164042174816, \"native_reported\": 0.022369164042174816}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 1,
+      "status": "ok"
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "input_conversion": 9.6186064183712e-05,
+        "native_execution": 0.022096894681453705,
+        "native_reported": 0.022096894681453705
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 0.059384701773524284,
+      "peak_rss_bytes": 7827456,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"input_conversion\": 9.6186064183712e-05, \"native_execution\": 0.022096894681453705, \"native_reported\": 0.022096894681453705}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 2,
+      "status": "ok"
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "input_conversion": 9.783636778593063e-05,
+        "native_execution": 0.022257497534155846,
+        "native_reported": 0.022257497534155846
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 0.059683648869395256,
+      "peak_rss_bytes": 7716864,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"input_conversion\": 9.783636778593063e-05, \"native_execution\": 0.022257497534155846, \"native_reported\": 0.022257497534155846}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 3,
+      "status": "ok"
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "input_conversion": 9.371433407068253e-05,
+        "native_execution": 0.02171765547245741,
+        "native_reported": 0.02171765547245741
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 0.05990878865122795,
+      "peak_rss_bytes": 7794688,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"input_conversion\": 9.371433407068253e-05, \"native_execution\": 0.02171765547245741, \"native_reported\": 0.02171765547245741}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 4,
+      "status": "ok"
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "input_conversion": 9.642262011766434e-05,
+        "native_execution": 0.022298933006823063,
+        "native_reported": 0.022298933006823063
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 0.05943319667130709,
+      "peak_rss_bytes": 7835648,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"input_conversion\": 9.642262011766434e-05, \"native_execution\": 0.022298933006823063, \"native_reported\": 0.022298933006823063}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 5,
+      "status": "ok"
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "input_conversion": 9.647291153669357e-05,
+        "native_execution": 0.02195687498897314,
+        "native_reported": 0.02195687498897314
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 0.05903353448957205,
+      "peak_rss_bytes": 7782400,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"input_conversion\": 9.647291153669357e-05, \"native_execution\": 0.02195687498897314, \"native_reported\": 0.02195687498897314}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 6,
+      "status": "ok"
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "input_conversion": 9.595789015293121e-05,
+        "native_execution": 0.02471066080033779,
+        "native_reported": 0.02471066080033779
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 0.05862244311720133,
+      "peak_rss_bytes": 7823360,
+      "stdout": "{\"implementation\": \"node2vec_c\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"input_conversion\": 9.595789015293121e-05, \"native_execution\": 0.02471066080033779, \"native_reported\": 0.02471066080033779}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 7,
+      "status": "ok"
+    },
+    {
+      "implementation": "pecanpy",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.0002088760957121849,
+        "transition_precompute": 2.937476271763444,
+        "walk_generation": 2.747712298296392,
+        "embedding_training": 0.014037320390343666
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 6.291736495681107,
+      "peak_rss_bytes": 343638016,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.0002088760957121849, \"transition_precompute\": 2.937476271763444, \"walk_generation\": 2.747712298296392, \"embedding_training\": 0.014037320390343666}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 1,
+      "status": "ok"
+    },
+    {
+      "implementation": "pecanpy",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.00021850597113370895,
+        "transition_precompute": 2.9465457275509834,
+        "walk_generation": 2.7411232190206647,
+        "embedding_training": 0.014337527565658092
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 6.298414335586131,
+      "peak_rss_bytes": 343752704,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.00021850597113370895, \"transition_precompute\": 2.9465457275509834, \"walk_generation\": 2.7411232190206647, \"embedding_training\": 0.014337527565658092}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 2,
+      "status": "ok"
+    },
+    {
+      "implementation": "pecanpy",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.00021242070943117142,
+        "transition_precompute": 2.958830324932933,
+        "walk_generation": 2.7343736849725246,
+        "embedding_training": 0.013964533805847168
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 6.28959331754595,
+      "peak_rss_bytes": 343764992,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.00021242070943117142, \"transition_precompute\": 2.958830324932933, \"walk_generation\": 2.7343736849725246, \"embedding_training\": 0.013964533805847168}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 3,
+      "status": "ok"
+    },
+    {
+      "implementation": "pecanpy",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.00020875036716461182,
+        "transition_precompute": 2.937787214294076,
+        "walk_generation": 2.737122917547822,
+        "embedding_training": 0.013883454725146294
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 6.289168634451926,
+      "peak_rss_bytes": 343818240,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.00020875036716461182, \"transition_precompute\": 2.937787214294076, \"walk_generation\": 2.737122917547822, \"embedding_training\": 0.013883454725146294}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 4,
+      "status": "ok"
+    },
+    {
+      "implementation": "pecanpy",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.00020794011652469635,
+        "transition_precompute": 2.9502403186634183,
+        "walk_generation": 2.7611768702045083,
+        "embedding_training": 0.01399601437151432
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 6.2955399146303535,
+      "peak_rss_bytes": 343867392,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.00020794011652469635, \"transition_precompute\": 2.9502403186634183, \"walk_generation\": 2.7611768702045083, \"embedding_training\": 0.01399601437151432}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 5,
+      "status": "ok"
+    },
+    {
+      "implementation": "pecanpy",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.00021217763423919678,
+        "transition_precompute": 2.9568780343979597,
+        "walk_generation": 2.761516329832375,
+        "embedding_training": 0.014026758261024952
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 6.292579773813486,
+      "peak_rss_bytes": 343855104,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.00021217763423919678, \"transition_precompute\": 2.9568780343979597, \"walk_generation\": 2.761516329832375, \"embedding_training\": 0.014026758261024952}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 6,
+      "status": "ok"
+    },
+    {
+      "implementation": "pecanpy",
+      "dataset": "karate",
+      "workers": 1,
+      "phase_seconds": {
+        "graph_load": 0.00021803658455610275,
+        "transition_precompute": 2.945698020979762,
+        "walk_generation": 2.727154274471104,
+        "embedding_training": 0.013935740105807781
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 6.284454279579222,
+      "peak_rss_bytes": 343752704,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 1, \"phase_seconds\": {\"graph_load\": 0.00021803658455610275, \"transition_precompute\": 2.945698020979762, \"walk_generation\": 2.727154274471104, \"embedding_training\": 0.013935740105807781}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0
+      ],
+      "repeat": 7,
+      "status": "ok"
+    },
+    {
+      "implementation": "pecanpy",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.00022131111472845078,
+        "transition_precompute": 2.9246738916262984,
+        "walk_generation": 2.6333110723644495,
+        "embedding_training": 0.01307247020304203
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 6.167174053378403,
+      "peak_rss_bytes": 344993792,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.00022131111472845078, \"transition_precompute\": 2.9246738916262984, \"walk_generation\": 2.6333110723644495, \"embedding_training\": 0.01307247020304203}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 1,
+      "status": "ok"
+    },
+    {
+      "implementation": "pecanpy",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.00020574778318405151,
+        "transition_precompute": 2.907952315174043,
+        "walk_generation": 2.709767732769251,
+        "embedding_training": 0.012530003674328327
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 6.2358062863349915,
+      "peak_rss_bytes": 344915968,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.00020574778318405151, \"transition_precompute\": 2.907952315174043, \"walk_generation\": 2.709767732769251, \"embedding_training\": 0.012530003674328327}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 2,
+      "status": "ok"
+    },
+    {
+      "implementation": "pecanpy",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.00022444222122430801,
+        "transition_precompute": 2.921718994155526,
+        "walk_generation": 2.7154211699962616,
+        "embedding_training": 0.011895774863660336
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 6.296479380689561,
+      "peak_rss_bytes": 344588288,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.00022444222122430801, \"transition_precompute\": 2.921718994155526, \"walk_generation\": 2.7154211699962616, \"embedding_training\": 0.011895774863660336}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 3,
+      "status": "ok"
+    },
+    {
+      "implementation": "pecanpy",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.0002137431874871254,
+        "transition_precompute": 2.89753305260092,
+        "walk_generation": 2.6931468714028597,
+        "embedding_training": 0.011893605813384056
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 6.245335964486003,
+      "peak_rss_bytes": 344784896,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0002137431874871254, \"transition_precompute\": 2.89753305260092, \"walk_generation\": 2.6931468714028597, \"embedding_training\": 0.011893605813384056}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 4,
+      "status": "ok"
+    },
+    {
+      "implementation": "pecanpy",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.00022012367844581604,
+        "transition_precompute": 2.8878964465111494,
+        "walk_generation": 2.7218930888921022,
+        "embedding_training": 0.013355174101889133
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 6.237285114824772,
+      "peak_rss_bytes": 344989696,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.00022012367844581604, \"transition_precompute\": 2.8878964465111494, \"walk_generation\": 2.7218930888921022, \"embedding_training\": 0.013355174101889133}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 5,
+      "status": "ok"
+    },
+    {
+      "implementation": "pecanpy",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.00021397974342107773,
+        "transition_precompute": 2.8810111433267593,
+        "walk_generation": 2.6849925806745887,
+        "embedding_training": 0.013360784389078617
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 6.1700902776792645,
+      "peak_rss_bytes": 344866816,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.00021397974342107773, \"transition_precompute\": 2.8810111433267593, \"walk_generation\": 2.6849925806745887, \"embedding_training\": 0.013360784389078617}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 6,
+      "status": "ok"
+    },
+    {
+      "implementation": "pecanpy",
+      "dataset": "karate",
+      "workers": 8,
+      "phase_seconds": {
+        "graph_load": 0.0002209693193435669,
+        "transition_precompute": 2.8914381098002195,
+        "walk_generation": 2.707711678929627,
+        "embedding_training": 0.013978593982756138
+      },
+      "embedding_rows": 34,
+      "embedding_dim": 128,
+      "success": true,
+      "wall_clock_seconds": 6.230519757606089,
+      "peak_rss_bytes": 344526848,
+      "stdout": "{\"implementation\": \"pecanpy\", \"dataset\": \"karate\", \"workers\": 8, \"phase_seconds\": {\"graph_load\": 0.0002209693193435669, \"transition_precompute\": 2.8914381098002195, \"walk_generation\": 2.707711678929627, \"embedding_training\": 0.013978593982756138}, \"embedding_rows\": 34, \"embedding_dim\": 128, \"success\": true}\n",
+      "stderr": "",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "repeat": 7,
+      "status": "ok"
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "string_human_ppi",
+      "workers": 1,
+      "repeat": 1,
+      "status": "oom",
+      "success": false,
+      "phase_seconds": {},
+      "wall_clock_seconds": 6.9137222757562995,
+      "peak_rss_bytes": 2052263936,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/scripts/run_adapter.py\", line 12, in <module>\n    result = run_spec(spec)\n             ^^^^^^^^^^^^^^\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/scripts/node2vec_adapters.py\", line 290, in run_spec\n    return run_node2vec_c(spec)\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/scripts/node2vec_adapters.py\", line 257, in run_node2vec_c\n    proc = subprocess.run(command, check=True, capture_output=True, text=True, env=env)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/remy/anaconda3/lib/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/home/remy/codex/benchmarks/node2vec_cpu/artifacts/implementations/node2vec_c/src/node2vec', '-input', '/home/remy/codex/benchmarks/node2vec_cpu/results/run_outputs/node2vec_c/string_human_ppi/workers_1/repeat_1/string_human_ppi.bcsr', '-output', '/home/remy/codex/benchmarks/node2vec_cpu/results/run_outputs/node2vec_c/string_human_ppi/workers_1/repeat_1/string_human_ppi.emb.bin', '-threads', '1', '-dim', '128', '-nwalks', '10', '-walklen', '80', '-window', '10', '-nsamples', '5', '-p', '1.0', '-q', '0.5', '-seed', '42', '-verbose', '0']' died with <Signals.SIGSEGV: 11>.\n",
+      "cpu_affinity": [
+        0
+      ],
+      "embedding_rows": null,
+      "embedding_dim": null
+    },
+    {
+      "implementation": "node2vec_c",
+      "dataset": "string_human_ppi",
+      "workers": 8,
+      "repeat": 1,
+      "status": "oom",
+      "success": false,
+      "phase_seconds": {},
+      "wall_clock_seconds": 6.892637066543102,
+      "peak_rss_bytes": 2052558848,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/scripts/run_adapter.py\", line 12, in <module>\n    result = run_spec(spec)\n             ^^^^^^^^^^^^^^\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/scripts/node2vec_adapters.py\", line 290, in run_spec\n    return run_node2vec_c(spec)\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"/home/remy/codex/benchmarks/node2vec_cpu/scripts/node2vec_adapters.py\", line 257, in run_node2vec_c\n    proc = subprocess.run(command, check=True, capture_output=True, text=True, env=env)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/remy/anaconda3/lib/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/home/remy/codex/benchmarks/node2vec_cpu/artifacts/implementations/node2vec_c/src/node2vec', '-input', '/home/remy/codex/benchmarks/node2vec_cpu/results/run_outputs/node2vec_c/string_human_ppi/workers_8/repeat_1/string_human_ppi.bcsr', '-output', '/home/remy/codex/benchmarks/node2vec_cpu/results/run_outputs/node2vec_c/string_human_ppi/workers_8/repeat_1/string_human_ppi.emb.bin', '-threads', '8', '-dim', '128', '-nwalks', '10', '-walklen', '80', '-window', '10', '-nsamples', '5', '-p', '1.0', '-q', '0.5', '-seed', '42', '-verbose', '0']' died with <Signals.SIGSEGV: 11>.\n",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "embedding_rows": null,
+      "embedding_dim": null
     }
   ],
   "summaries": [
@@ -1816,7 +1931,8 @@
           "max": 11.77385581471026
         }
       },
-      "largest_phase": "embedding_training (37.323s)"
+      "largest_phase": "embedding_training (37.323s)",
+      "status": "ok"
     },
     {
       "dataset": "ca_hepth",
@@ -1857,7 +1973,8 @@
           "max": 6.97758618555963
         }
       },
-      "largest_phase": "embedding_training (8.725s)"
+      "largest_phase": "embedding_training (8.725s)",
+      "status": "ok"
     },
     {
       "dataset": "ca_hepth",
@@ -1892,7 +2009,8 @@
           "max": 0.008010624907910824
         }
       },
-      "largest_phase": "embedding_training (4.141s)"
+      "largest_phase": "embedding_training (4.141s)",
+      "status": "ok"
     },
     {
       "dataset": "ca_hepth",
@@ -1927,7 +2045,8 @@
           "max": 0.008014297112822533
         }
       },
-      "largest_phase": "embedding_training (1.410s)"
+      "largest_phase": "embedding_training (1.410s)",
+      "status": "ok"
     },
     {
       "dataset": "ca_hepth",
@@ -1968,7 +2087,8 @@
           "max": 17.189033401198685
         }
       },
-      "largest_phase": "native_execution (17.186s)"
+      "largest_phase": "native_execution (17.186s)",
+      "status": "ok"
     },
     {
       "dataset": "ca_hepth",
@@ -2009,7 +2129,8 @@
           "max": 20.844866639003158
         }
       },
-      "largest_phase": "native_execution (20.786s)"
+      "largest_phase": "native_execution (20.786s)",
+      "status": "ok"
     },
     {
       "dataset": "ca_hepth",
@@ -2056,7 +2177,8 @@
           "max": 6.751594874076545
         }
       },
-      "largest_phase": "embedding_training (33.390s)"
+      "largest_phase": "embedding_training (33.390s)",
+      "status": "ok"
     },
     {
       "dataset": "ca_hepth",
@@ -2103,7 +2225,8 @@
           "max": 4.4357486087828875
         }
       },
-      "largest_phase": "embedding_training (7.278s)"
+      "largest_phase": "embedding_training (7.278s)",
+      "status": "ok"
     },
     {
       "dataset": "karate",
@@ -2144,7 +2267,8 @@
           "max": 0.03188679926097393
         }
       },
-      "largest_phase": "transition_and_walk_generation (0.032s)"
+      "largest_phase": "transition_and_walk_generation (0.032s)",
+      "status": "ok"
     },
     {
       "dataset": "karate",
@@ -2185,7 +2309,8 @@
           "max": 1.011041552759707
         }
       },
-      "largest_phase": "transition_and_walk_generation (0.972s)"
+      "largest_phase": "transition_and_walk_generation (0.972s)",
+      "status": "ok"
     },
     {
       "dataset": "karate",
@@ -2220,7 +2345,8 @@
           "max": 0.0008856272324919701
         }
       },
-      "largest_phase": "embedding_training (0.570s)"
+      "largest_phase": "embedding_training (0.570s)",
+      "status": "ok"
     },
     {
       "dataset": "karate",
@@ -2255,7 +2381,8 @@
           "max": 0.0009594559669494629
         }
       },
-      "largest_phase": "embedding_training (0.566s)"
+      "largest_phase": "embedding_training (0.566s)",
+      "status": "ok"
     },
     {
       "dataset": "karate",
@@ -2296,7 +2423,8 @@
           "max": 0.011222301982343197
         }
       },
-      "largest_phase": "native_execution (0.010s)"
+      "largest_phase": "native_execution (0.010s)",
+      "status": "ok"
     },
     {
       "dataset": "karate",
@@ -2337,7 +2465,8 @@
           "max": 0.02471066080033779
         }
       },
-      "largest_phase": "native_execution (0.022s)"
+      "largest_phase": "native_execution (0.022s)",
+      "status": "ok"
     },
     {
       "dataset": "karate",
@@ -2384,7 +2513,8 @@
           "max": 2.761516329832375
         }
       },
-      "largest_phase": "transition_precompute (2.948s)"
+      "largest_phase": "transition_precompute (2.948s)",
+      "status": "ok"
     },
     {
       "dataset": "karate",
@@ -2431,7 +2561,54 @@
           "max": 2.7218930888921022
         }
       },
-      "largest_phase": "transition_precompute (2.902s)"
+      "largest_phase": "transition_precompute (2.902s)",
+      "status": "ok"
+    },
+    {
+      "dataset": "string_human_ppi",
+      "implementation": "node2vec_c",
+      "workers": 1,
+      "repeats": 1,
+      "status": "oom",
+      "embedding_rows": null,
+      "embedding_dim": null,
+      "wall_clock_seconds": {
+        "mean": 6.9137222757562995,
+        "stdev": 0.0,
+        "min": 6.9137222757562995,
+        "max": 6.9137222757562995
+      },
+      "peak_rss_bytes": {
+        "mean": 2052263936,
+        "stdev": 0.0,
+        "min": 2052263936,
+        "max": 2052263936
+      },
+      "phase_seconds": {},
+      "largest_phase": "oom"
+    },
+    {
+      "dataset": "string_human_ppi",
+      "implementation": "node2vec_c",
+      "workers": 8,
+      "repeats": 1,
+      "status": "oom",
+      "embedding_rows": null,
+      "embedding_dim": null,
+      "wall_clock_seconds": {
+        "mean": 6.892637066543102,
+        "stdev": 0.0,
+        "min": 6.892637066543102,
+        "max": 6.892637066543102
+      },
+      "peak_rss_bytes": {
+        "mean": 2052558848,
+        "stdev": 0.0,
+        "min": 2052558848,
+        "max": 2052558848
+      },
+      "phase_seconds": {},
+      "largest_phase": "oom"
     }
   ]
 }

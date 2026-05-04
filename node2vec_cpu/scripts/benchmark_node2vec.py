@@ -1,6 +1,7 @@
 import argparse
 import json
 import os
+import resource
 import shutil
 import statistics
 import subprocess
@@ -21,6 +22,7 @@ RUN_OUTPUTS_DIR = RESULTS_DIR / "run_outputs"
 MANIFEST_PATH = ROOT_DIR / "implementations.json"
 ARTIFACTS_DIR = ROOT_DIR / "artifacts" / "implementations"
 ADAPTER_PATH = Path(__file__).resolve().parent / "run_adapter.py"
+MEMORY_LIMIT_BYTES = 32 * 1024 * 1024 * 1024
 
 COMMON_PARAMS = {
     "dimensions": 128,
@@ -116,13 +118,28 @@ def build_run_spec(implementation: dict, dataset: dict, workers: int, repeat: in
         "output_dir": str(output_dir),
         "benchmark_root": str(ROOT_DIR),
         "runner_python": str(python_bin) if python_bin else sys.executable,
+        "memory_limit_bytes": MEMORY_LIMIT_BYTES,
     }
 
 
-def preexec_for_affinity(cpu_ids: list[int]):
+def preexec_for_affinity(cpu_ids: list[int], memory_limit_bytes: int):
     def _inner() -> None:
         os.sched_setaffinity(0, cpu_ids)
+        resource.setrlimit(resource.RLIMIT_AS, (memory_limit_bytes, memory_limit_bytes))
     return _inner
+
+
+def is_oom_result(returncode: int, peak_rss: int, stdout: str, stderr: str, memory_limit_bytes: int) -> bool:
+    combined = (stdout + "\n" + stderr).lower()
+    if "memoryerror" in combined or "std::bad_alloc" in combined or "cannot allocate memory" in combined:
+        return True
+    if "signals.sigsegv" in combined or "sigsegv" in combined:
+        return True
+    if peak_rss >= memory_limit_bytes:
+        return True
+    if returncode < 0 and abs(returncode) in {9, 11}:
+        return True
+    return False
 
 
 def run_once(spec: dict, poll_seconds: float) -> dict:
@@ -155,13 +172,21 @@ def run_once(spec: dict, poll_seconds: float) -> dict:
         text=True,
         env=env,
         cwd=ROOT_DIR,
-        preexec_fn=preexec_for_affinity(cpu_ids) if hasattr(os, "sched_setaffinity") else None,
+        preexec_fn=preexec_for_affinity(cpu_ids, spec["memory_limit_bytes"]) if hasattr(os, "sched_setaffinity") else None,
     )
     ps_proc = psutil.Process(proc.pid)
     peak_rss = 0
+    killed_for_oom = False
 
     while proc.poll() is None:
         peak_rss = max(peak_rss, total_rss_bytes(ps_proc))
+        if peak_rss > spec["memory_limit_bytes"]:
+            killed_for_oom = True
+            try:
+                proc.kill()
+            except ProcessLookupError:
+                pass
+            break
         time.sleep(poll_seconds)
 
     peak_rss = max(peak_rss, total_rss_bytes(ps_proc))
@@ -170,12 +195,30 @@ def run_once(spec: dict, poll_seconds: float) -> dict:
     spec_path.unlink(missing_ok=True)
 
     if proc.returncode != 0:
+        if killed_for_oom or is_oom_result(proc.returncode, peak_rss, stdout, stderr, spec["memory_limit_bytes"]):
+            return {
+                "implementation": spec["implementation"]["name"],
+                "dataset": spec["dataset"]["name"],
+                "workers": spec["workers"],
+                "repeat": spec["repeat"],
+                "status": "oom",
+                "success": False,
+                "phase_seconds": {},
+                "wall_clock_seconds": wall_clock,
+                "peak_rss_bytes": peak_rss,
+                "stdout": stdout,
+                "stderr": stderr,
+                "cpu_affinity": cpu_ids,
+                "embedding_rows": None,
+                "embedding_dim": None,
+            }
         raise RuntimeError(
             f"{spec['implementation']['name']} failed on {spec['dataset']['name']} "
             f"(workers={spec['workers']})\nSTDOUT:\n{stdout}\nSTDERR:\n{stderr}"
         )
 
     result = json.loads(stdout)
+    result["status"] = "ok"
     result["wall_clock_seconds"] = wall_clock
     result["peak_rss_bytes"] = peak_rss
     result["stdout"] = stdout
@@ -203,19 +246,20 @@ def find_karate_dataset(datasets: list[dict]) -> dict | None:
 
 def build_markdown_table(rows: list[dict]) -> str:
     header = (
-        "| Dataset | Implementation | Workers | Repeats | Mean total (s) | "
+        "| Dataset | Implementation | Workers | Repeats | Status | Mean total (s) | "
         "Total stdev (s) | Mean peak RSS | Largest phase |\n"
-        "|---|---|---:|---:|---:|---:|---:|---|"
+        "|---|---|---:|---:|---|---:|---:|---:|---|"
     )
     lines = [header]
     for row in rows:
         lines.append(
-            "| {dataset} | {implementation} | {workers} | {repeats} | {total_mean:.3f} | "
+            "| {dataset} | {implementation} | {workers} | {repeats} | {status} | {total_mean:.3f} | "
             "{total_stdev:.3f} | {rss_mean} | {largest_phase} |".format(
                 dataset=row["dataset"],
                 implementation=row["implementation"],
                 workers=row["workers"],
                 repeats=row["repeats"],
+                status=row["status"],
                 total_mean=row["wall_clock_seconds"]["mean"],
                 total_stdev=row["wall_clock_seconds"]["stdev"],
                 rss_mean=format_bytes(row["peak_rss_bytes"]["mean"]),
@@ -321,6 +365,16 @@ def largest_phase_name(summary: dict) -> str:
     return f"{name} ({stats['mean']:.3f}s)"
 
 
+def normalize_summary_rows(summary_rows: list[dict]) -> list[dict]:
+    normalized: list[dict] = []
+    for row in summary_rows:
+        updated = dict(row)
+        updated.setdefault("status", "ok")
+        updated.setdefault("largest_phase", largest_phase_name(updated))
+        normalized.append(updated)
+    return normalized
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--dataset", action="append")
@@ -387,6 +441,7 @@ def main() -> None:
                     runs.append(result)
                     print(
                         f"[{dataset['name']}] {implementation['name']} workers={workers} repeat={repeat}: "
+                        f"status={result['status']}, "
                         f"{result['wall_clock_seconds']:.3f}s, peak RSS {format_bytes(result['peak_rss_bytes'])}",
                         flush=True,
                     )
@@ -405,23 +460,34 @@ def main() -> None:
             run for run in runs
             if run["dataset"] == dataset_name and run["implementation"] == implementation_name and run["workers"] == workers
         ]
-        phase_names = sorted({name for run in selected for name in run["phase_seconds"].keys()})
-        phase_summary = {
-            name: summarize([run["phase_seconds"][name] for run in selected if name in run["phase_seconds"]])
-            for name in phase_names
-        }
+        successful = [run for run in selected if run["status"] == "ok"]
+        if successful:
+            phase_names = sorted({name for run in successful for name in run["phase_seconds"].keys()})
+            phase_summary = {
+                name: summarize([run["phase_seconds"][name] for run in successful if name in run["phase_seconds"]])
+                for name in phase_names
+            }
+            embedding_rows = successful[0]["embedding_rows"]
+            embedding_dim = successful[0]["embedding_dim"]
+            largest_phase = None
+        else:
+            phase_summary = {}
+            embedding_rows = None
+            embedding_dim = None
+            largest_phase = "oom"
         summary = {
             "dataset": dataset_name,
             "implementation": implementation_name,
             "workers": workers,
             "repeats": len(selected),
-            "embedding_rows": selected[0]["embedding_rows"],
-            "embedding_dim": selected[0]["embedding_dim"],
+            "status": "oom" if all(run["status"] == "oom" for run in selected) else "ok",
+            "embedding_rows": embedding_rows,
+            "embedding_dim": embedding_dim,
             "wall_clock_seconds": summarize([run["wall_clock_seconds"] for run in selected]),
             "peak_rss_bytes": summarize([run["peak_rss_bytes"] for run in selected]),
             "phase_seconds": phase_summary,
         }
-        summary["largest_phase"] = largest_phase_name(summary)
+        summary["largest_phase"] = largest_phase if largest_phase is not None else largest_phase_name(summary)
         summaries.append(summary)
         summary_rows.append(summary)
 
